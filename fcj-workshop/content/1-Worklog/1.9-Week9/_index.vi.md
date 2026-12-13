@@ -20,7 +20,7 @@ pre: " <b> 1.9. </b> "
 |---|---|---|---|---|
 | Ngày 1 | Chạy `terraform/bootstrap/` (6 tài nguyên S3 bảo mật), xử lý lỗi dấu chấm PowerShell 5.1 và dùng `-plugin-dir` cục bộ. | 30/11/2026 | 30/11/2026 | [Terraform Init Options](https://developer.hashicorp.com/terraform/cli/commands/init) |
 | Ngày 2 | Kết nối stack chính với S3 backend (`encrypt=true`, `use_lockfile=true`) và kiểm duyệt tệp `deployment-lab.tfplan` (`27 to add`). | 01/12/2026 | 01/12/2026 | [Terraform Plan Out](https://developer.hashicorp.com/terraform/cli/commands/plan) |
-| Ngày 3 | Thực thi `terraform apply` (`27 added, 0 changed, 0 destroyed`) và bấm xác nhận đăng ký email SNS. | 02/12/2026 | 02/12/2026 | [Amazon SNS Subscriptions](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) |
+| Ngày 3 | Thực thi `terraform apply` (`27 added, 0 changed, 0 destroyed`) và xác nhận đăng ký email SNS. | 02/12/2026 | 02/12/2026 | [Amazon SNS Subscriptions](https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html) |
 | Ngày 4 | Kiểm tra và chụp bằng chứng AWS Console (Lambda, IAM Roles, S3, DynamoDB, SQS, EventBridge, CloudWatch, Budgets). | 03/12/2026 | 03/12/2026 | [AWS Management Console](https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html) |
 | Ngày 5 | Tham dự **AWS re:Invent 2026 Watch & Build Party** tại tầng 26 Bitexco và thi Mini-Hackathon 90 phút cùng Kiro AI-SDLC. | 05/12/2026 | 05/12/2026 | [Báo cáo Sự kiện 2](/vi/4-eventparticipated/4.2-event2/) |
 

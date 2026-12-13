@@ -40,16 +40,23 @@ A more resilient approach places a centralized **AI Gateway** (deployed on **Ama
   - Automatic request rejection once budgets are exceeded.
 
 #### 3. Token-Level Cost Governance
-- Request counts alone do not reflect AI costs—short prompts and long conversational histories consume vastly different token volumes.
-- The Gateway tracks input tokens, output tokens, model ID, caller identity, and daily/monthly token budgets, allowing tiered policies:
-  - Sandbox/testing apps: low token caps.
+- In AI systems, request counts alone do not accurately reflect cost—a short prompt and a request containing a long conversation history can consume vastly different token volumes.
+- The Gateway can track:
+  - Input token counts.
+  - Output token counts.
+  - Selected model ID.
+  - User or application initiating the request.
+  - Total daily or monthly token budgets.
+- For example, organizations can enforce tiered policies:
+  - Sandbox/testing applications: low token limits.
   - Production workloads: dedicated quotas.
-  - Simple tasks: economical models; complex tasks: frontier models.
+  - Simple tasks: economical models.
+  - Complex tasks: frontier models.
 
 ---
 
 ### How the Fallback Mechanism Works
-With **Amazon Bedrock** as the primary route, transient errors, timeouts, sustained throttling, or regional model unavailability trigger controlled failover:
+With **Amazon Bedrock** as the primary route, transient errors, timeouts, sustained throttling, or regional model unavailability trigger controlled failover to a third-party AI provider:
 1. Client sends a request to the AI Gateway.
 2. Gateway authenticates the caller and validates quota/token budgets.
 3. Gateway forwards the request to Amazon Bedrock.
@@ -58,41 +65,83 @@ With **Amazon Bedrock** as the primary route, transient errors, timeouts, sustai
 6. If failures persist, Gateway routes the request to a fallback third-party AI provider.
 7. Gateway normalizes the response payload via an adapter before returning it to the client.
 
-**Important distinction:** Only transient failures (timeouts, network drops, sustained throttling) should trigger fallback. Client errors—such as malformed payloads, invalid model IDs, or unauthorized requests—must be returned directly rather than blindly failed over.
+**Important distinction:** Fallback should not be triggered for every error type. Transient issues such as timeouts, network errors, or temporary throttling can be retried or routed to a fallback provider. In contrast, malformed requests, non-existent model IDs, or unauthorized requests must be handled directly rather than blindly failed over.
 
 ---
 
 ### Circuit Breaker Protection Against Retry Storms
-When Bedrock experiences sustained errors, continuing to hammer the primary route increases latency and system pressure. A **Circuit Breaker** manages three states:
+When Bedrock experiences sustained errors, continuing to hammer the primary route increases latency and system pressure.
+
+A **Circuit Breaker** typically operates in three states:
 - **Closed:** Bedrock operates normally.
 - **Open:** Sustained failures detected; Gateway temporarily routes traffic directly to the fallback provider.
 - **Half-Open:** Gateway sends limited probe requests to verify whether Bedrock has recovered.
 
-Because Bedrock and external providers differ in output style, context windows, token accounting, and API schemas, the Gateway includes an **adapter layer** to maintain a consistent API contract while noting that fallback improves availability rather than guaranteeing identical model outputs.
+This mechanism mitigates *retry storms* and improves response times during primary route degradation. However, Bedrock models and third-party models can differ in output quality, context windows, token accounting, and API schemas. Therefore, the Gateway typically includes an **adapter layer** to normalize requests and responses into a unified format.
+
+Fallback improves availability, but it does not guarantee that two different models will produce identical outputs.
 
 ---
 
 ### Protecting Credentials with AWS Secrets Manager
-External AI provider API keys must never be hardcoded in source code, Docker images, or Git-tracked configuration files. **AWS Secrets Manager** stores fallback API keys, custom endpoints, and rotation metadata centrally:
-- **Primary Route (Amazon Bedrock):** `Gateway → IAM Role → Bedrock` (IAM Task Role on ECS or Instance Profile on EC2 — zero static keys).
-- **Fallback Route (External Provider):** `Gateway → Secrets Manager → API Key → Fallback Provider`.
+When calling a third-party AI provider, the Gateway typically requires an API key. This key must never be hardcoded in source code, Docker images, or Git-tracked configuration files.
+
+**AWS Secrets Manager** can centrally store and manage sensitive credentials such as:
+- Fallback provider API keys.
+- Custom provider endpoints.
+- Sensitive security configuration values.
+- Secrets supporting automated credential rotation.
+
+A Gateway running on ECS can use an **IAM Task Role** to read secrets, while an EC2 deployment can use an **IAM Instance Profile**. Authentication can be cleanly separated into two paths:
+- **Amazon Bedrock:** `Gateway → IAM Role → Bedrock`
+- **Third-Party Provider:** `Gateway → Secrets Manager → API Key → Provider`
 
 ---
 
 ### End-to-End Observability with Amazon CloudWatch
-The AI Gateway emits structured logs and metrics to **Amazon CloudWatch**:
-- **Per-request log fields:** Request ID, active provider and model, latency, input/output token counts, success/failure status, fallback trigger reason, and retry count.
-- **Key operational metrics:** Success rate, throttling rate, fallback rate, average and p95 latency, total token consumption, quota-rejection count, and per-provider error counts.
+The AI Gateway can emit structured logs and metrics to **Amazon CloudWatch** to monitor overall system health.
+
+Each request log entry can include:
+- Request ID.
+- Provider used.
+- Selected model.
+- Response latency.
+- Input and output token counts.
+- Success or failure status.
+- Fallback trigger reason.
+- Retry count.
+
+Key operational metrics include:
+- Request success rate.
+- Throttling rate.
+- Fallback rate.
+- Average and p95 latency.
+- Total token consumption.
+- Requests rejected due to quota exhaustion.
+- Error counts from Bedrock or fallback providers.
 
 ---
 
 ### When Should You Adopt an AI Gateway?
-An AI Gateway delivers strong value when multiple applications share AI capacity, organizations need centralized quota and token-cost governance, multi-provider resilience is required, or models must be swapped without modifying clients. For small prototypes with low traffic, calling Amazon Bedrock directly remains simpler until scale, cost control, and high availability become priorities.
+An AI Gateway is particularly well-suited when:
+- Multiple applications share AI capabilities.
+- Organizations need centralized quota and cost management.
+- Systems require multi-provider fallback resilience.
+- Teams need to switch models without modifying client applications.
+- Token usage must be tracked by user, department, or application.
+- Data governance and audit logging are required.
+- Applications need a single unified API across multiple AI providers.
+
+Conversely, for a small application or low-traffic prototype, calling Amazon Bedrock directly remains simpler and more practical. An AI Gateway delivers clear value once the system grows to require scale, cost governance, security isolation, and high availability.
 
 ---
 
 ### Conclusion
-An AI Gateway is far more than a simple proxy—it is a centralized control plane for traffic management, quota enforcement, token budgeting, credential isolation, observability, and multi-provider resilience. Pairing Amazon Bedrock as the primary route with a controlled fallback provider, AWS Secrets Manager, and CloudWatch prevents single-provider lock-in while requiring thoughtful evaluation of cross-model quality, cost, and data compliance before production rollout.
+An AI Gateway is far more than a simple proxy forwarding requests to Amazon Bedrock. It serves as a centralized control plane enabling organizations to manage traffic, quotas, tokens, costs, security, and multi-provider routing.
+
+In this architecture, Amazon Bedrock serves as the primary route, a third-party provider acts as the controlled fallback, AWS Secrets Manager protects sensitive API keys, and Amazon CloudWatch delivers end-to-end observability.
+
+This approach prevents tight coupling to a single model or provider. Before deploying to production, however, organizations should carefully evaluate cost, cross-model output quality, data privacy requirements, and compliance policies when using third-party providers.
 
 ---
 

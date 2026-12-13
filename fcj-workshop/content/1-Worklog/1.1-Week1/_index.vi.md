@@ -34,3 +34,5 @@ pre: " <b> 1.1. </b> "
 - [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 - [AWS CLI Version 2 User Guide](https://docs.aws.amazon.com/cli/latest/userguide/)
 - [AWS Study Group — Cloud Journey](https://cloudjourney.awsstudygroup.com/)
+- [Kênh YouTube AWS Study Group](https://www.youtube.com/@AWSStudyGroup)
+- [Nhóm Facebook AWS Study Group](https://www.facebook.com/groups/660548818043427)

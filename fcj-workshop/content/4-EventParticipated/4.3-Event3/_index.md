@@ -9,11 +9,10 @@ pre: " <b> 4.3. </b> "
 # Cloud Mastery x FCAJ — Enterprise CloudOps Workshop
 
 ### Event Information
-- **Event Name:** Cloud Mastery x FCAJ — Enterprise CloudOps
-- **Date & Time:** Saturday, December 12, 2026 (Morning)
-- **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
-- **Organizers:** FPT University & First Cloud AI Journey (FCAJ)
-- **Role:** Attendee / FCAJ Cloud Intern
+- **Event Name:** Cloud Mastery x FCAJ (CloudOps)
+- **Date & Time:** Morning, December 12, 2026
+- **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+- **Role:** Attendee
 
 ---
 

@@ -9,11 +9,10 @@ pre: " <b> 4.3. </b> "
 # Cloud Mastery x FCAJ — Chuyên đề CloudOps thực chiến
 
 ### Thông tin sự kiện
-- **Tên sự kiện:** Cloud Mastery x FCAJ — CloudOps thực chiến
-- **Thời gian:** Sáng Thứ Bảy, ngày `12/12/2026`
-- **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Đơn vị tổ chức:** Đại học FPT kết hợp First Cloud AI Journey (FCAJ)
-- **Vai trò:** Người tham dự / Thực tập sinh FCAJ
+- **Tên sự kiện:** Cloud Mastery x FCAJ (CloudOps)
+- **Thời gian:** Sáng ngày 12/12/2026
+- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Vai trò:** Người tham dự
 
 ---
 

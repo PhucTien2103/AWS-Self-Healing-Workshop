@@ -10,10 +10,9 @@ pre: " <b> 4.1. </b> "
 
 ### Event Information
 - **Event Name:** AWS Student Community Day Vietnam 2026
-- **Date & Time:** Saturday, November 21, 2026 (Morning, 3 hours)
-- **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
-- **Organizers:** Jointly organized by 4 university AWS Student Builder Groups (HCMUTE, HUFLIT, PTIT, SGU)
-- **Role:** Attendee / Student Builder
+- **Date & Time:** Morning, November 21, 2026
+- **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+- **Role:** Attendee
 
 ---
 

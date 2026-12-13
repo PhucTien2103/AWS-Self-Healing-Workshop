@@ -10,10 +10,9 @@ pre: " <b> 4.1. </b> "
 
 ### Thông tin sự kiện
 - **Tên sự kiện:** AWS Student Community Day Vietnam 2026
-- **Thời gian:** Sáng Thứ Bảy, ngày `21/11/2026` (3 tiếng)
-- **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Đơn vị tổ chức:** Liên minh 4 cộng đồng AWS Student Builder Group tại TP.HCM (HCMUTE, HUFLIT, PTIT, SGU)
-- **Vai trò:** Người tham dự (Student Builder)
+- **Thời gian:** Sáng ngày 21/11/2026
+- **Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+- **Vai trò:** Người tham dự
 
 ---
 

@@ -6,19 +6,31 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Mục này tổng hợp **03 sự kiện chuyên môn và cộng đồng** đã tham gia trực tiếp tại Tòa nhà Bitexco, TP. Hồ Chí Minh trong thời gian thực tập tại **AWS First Cloud AI Journey (FCAJ)**, tập trung vào bảo mật Cloud doanh nghiệp, phát triển phần mềm ứng dụng AI (Kiro / AI-SDLC) và vận hành CloudOps thực chiến.
+Trong quá trình thực tập, đã tham gia 3 sự kiện tại Tòa nhà Bitexco, TP. Hồ Chí Minh:
 
-### [Sự kiện 1 — AWS Student Community Day Vietnam 2026](4.1-event1/)
-- **Thời gian:** Thứ Bảy, ngày `21/11/2026`
-- **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Vai trò:** Người tham dự (Student Builder)
+### [Event 1](4.1-event1/)
+&emsp;**Tên sự kiện:** AWS Student Community Day Vietnam 2026
 
-### [Sự kiện 2 — AWS re:Invent 2026 Watch & Build Party (TP. Hồ Chí Minh)](4.2-event2/)
-- **Thời gian:** Thứ Bảy, ngày `05/12/2026` (`09:00 – 12:00`)
-- **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Vai trò:** Người tham dự / Thí sinh Mini-Hackathon
+&emsp;**Thời gian:** Sáng ngày 21/11/2026
 
-### [Sự kiện 3 — Cloud Mastery x FCAJ: Chuyên đề CloudOps thực chiến](4.3-event3/)
-- **Thời gian:** Thứ Bảy, ngày `12/12/2026`
-- **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Vai trò:** Người tham dự / Thực tập sinh FCAJ
+&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
+
+### [Event 2](4.2-event2/)
+&emsp;**Tên sự kiện:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
+
+&emsp;**Thời gian:** 09:00 – 12:00 ngày 05/12/2026
+
+&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
+
+### [Event 3](4.3-event3/)
+&emsp;**Tên sự kiện:** Cloud Mastery x FCAJ (CloudOps)
+
+&emsp;**Thời gian:** Sáng ngày 12/12/2026
+
+&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự

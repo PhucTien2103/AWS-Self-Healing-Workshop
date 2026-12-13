@@ -9,12 +9,11 @@ pre: " <b> 4.2. </b> "
 # AWS re:Invent 2026 Watch & Build Party — Ho Chi Minh City
 
 ### Event Information
-- **Event Name:** AWS re:Invent 2026 Watch & Build Party — Ho Chi Minh City
-- **Date & Time:** Saturday, December 5, 2026 (`09:00 – 12:00`)
-- **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
-- **Organizer:** AWS Student Builder Group HUFLIT
-- **Role:** Attendee / Mini-Hackathon Participant
-- **Mini-Hackathon Repository (Built with Kiro):** [PhucTien2103/take-ownership](https://github.com/PhucTien2103/take-ownership)
+- **Event Name:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
+- **Date & Time:** 09:00 – 12:00, December 5, 2026
+- **Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+- **Role:** Attendee
+- **Mini-Hackathon Repository (Kiro):** [PhucTien2103/take-ownership](https://github.com/PhucTien2103/take-ownership)
 
 ---
 

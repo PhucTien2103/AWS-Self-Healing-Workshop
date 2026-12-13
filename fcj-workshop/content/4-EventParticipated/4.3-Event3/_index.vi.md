@@ -39,5 +39,5 @@ pre: " <b> 4.3. </b> "
 
 ### Bài học rút ra và đóng góp cá nhân
 - Phiên 2 (*Build, Heal, Break — Autonomous Cloud Operations*) liên hệ trực tiếp với dự án **AWS Self-Healing Agent** của nhóm, gợi mở hướng mở rộng kiểm thử lỗi chủ động bằng AWS FIS và vòng lặp Agentic Ops trong tương lai.
-- Phiên 1, 3 và 4 giúp tôi nâng tầm tư duy vận hành từ mức dịch vụ đơn lẻ lên quy mô doanh nghiệp (Shift-Left Security, kiến trúc mạng đa tài khoản, chống Gray Failure và Static Stability).
+- Phiên 1, 3 và 4 giúp nâng tầm tư duy vận hành từ mức dịch vụ đơn lẻ lên quy mô doanh nghiệp (Shift-Left Security, kiến trúc mạng đa tài khoản, chống Gray Failure và Static Stability).
 - Tham gia đầy đủ cả 4 phiên chuyên đề và tích cực tương tác trong thử thách "Đồng Lòng Diệt Boss".

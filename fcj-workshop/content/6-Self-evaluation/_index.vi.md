@@ -8,7 +8,7 @@ pre: " <b> 6. </b> "
 
 # Tự đánh giá quá trình thực tập
 
-Sau 3 tháng thực tập (`01/10/2026 – 01/01/2027`) tại chương trình **AWS First Cloud AI Journey (FCAJ)**, tôi tự đánh giá trung thực quá trình làm việc của bản thân theo đúng **08 tiêu chí đánh giá của FCAJ**:
+Sau 3 tháng thực tập (`01/10/2026 – 01/01/2027`) tại chương trình **AWS First Cloud AI Journey (FCAJ)**, dưới đây là bảng tự đánh giá trung thực quá trình làm việc theo đúng **08 tiêu chí đánh giá của FCAJ**:
 
 | STT | Tiêu chí đánh giá | Mức đánh giá | Nhận xét chi tiết |
 |---|---|---|---|

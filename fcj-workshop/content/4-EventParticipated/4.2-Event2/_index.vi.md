@@ -33,4 +33,4 @@ pre: " <b> 4.2. </b> "
 
 ### Bài học rút ra và đóng góp cá nhân
 - Trải nghiệm thực tế tốc độ phát triển ứng dụng với quy trình **AI-SDLC** có cấu trúc, đồng thời nắm rõ tầm quan trọng của việc kiểm soát diff và lịch sử commit trên GitHub thay vì phó mặc hoàn toàn cho AI.
-- Củng cố trực tiếp triết lý thiết kế **Human-in-the-Loop** mà tôi áp dụng trong dự án **AWS Self-Healing Agent**: AI hỗ trợ tăng tốc phân tích và đề xuất mã nguồn, nhưng bước kiểm duyệt và phê duyệt cuối cùng vẫn do kỹ sư đảm nhiệm.
+- Củng cố trực tiếp triết lý thiết kế **Human-in-the-Loop** được áp dụng trong dự án **AWS Self-Healing Agent**: AI hỗ trợ tăng tốc phân tích và đề xuất mã nguồn, nhưng bước kiểm duyệt và phê duyệt cuối cùng vẫn do kỹ sư đảm nhiệm.

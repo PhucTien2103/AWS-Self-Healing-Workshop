@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong thời gian thực tập tại **AWS First Cloud AI Journey (FCAJ)**, tôi đã tham gia trực tiếp **03 sự kiện chuyên môn và cộng đồng** tại Tòa nhà Bitexco, TP. Hồ Chí Minh, tập trung vào bảo mật Cloud doanh nghiệp, phát triển phần mềm ứng dụng AI (Kiro / AI-SDLC) và vận hành CloudOps thực chiến.
+Mục này tổng hợp **03 sự kiện chuyên môn và cộng đồng** đã tham gia trực tiếp tại Tòa nhà Bitexco, TP. Hồ Chí Minh trong thời gian thực tập tại **AWS First Cloud AI Journey (FCAJ)**, tập trung vào bảo mật Cloud doanh nghiệp, phát triển phần mềm ứng dụng AI (Kiro / AI-SDLC) và vận hành CloudOps thực chiến.
 
 ### [Sự kiện 1 — AWS Student Community Day Vietnam 2026](4.1-event1/)
 - **Thời gian:** Thứ Bảy, ngày `21/11/2026`

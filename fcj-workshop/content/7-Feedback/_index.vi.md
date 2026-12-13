@@ -9,7 +9,7 @@ pre: " <b> 7. </b> "
 # Chia sẻ và đóng góp ý kiến
 
 ### 1. Cảm nhận chung về chương trình FCAJ
-Ba tháng thực tập tại chương trình **AWS First Cloud AI Journey (FCAJ)** là trải nghiệm thực chiến rất giá trị đối với tôi. Thay vì chỉ dừng lại ở lý thuyết đám mây, tôi được trực tiếp thiết kế, triển khai bằng Terraform, xử lý lỗi thực tế và kiểm chứng trọn vẹn một hệ thống Serverless tích hợp Amazon Bedrock trên AWS với đầy đủ rào chắn bảo mật và kiểm soát chi phí. Môi trường kỷ luật, cởi mở tại văn phòng Bitexco cùng chuỗi sự kiện cộng đồng (*AWS Student Community Day 2026*, *AWS re:Invent Watch & Build Party*, *Cloud Mastery x FCAJ*) đã giúp tôi trưởng thành rõ rệt về tư duy CloudOps.
+Ba tháng thực tập tại chương trình **AWS First Cloud AI Journey (FCAJ)** là một trải nghiệm thực chiến rất giá trị. Thay vì chỉ dừng lại ở lý thuyết đám mây, sinh viên được trực tiếp thiết kế, triển khai bằng Terraform, xử lý lỗi thực tế và kiểm chứng trọn vẹn một hệ thống Serverless tích hợp Amazon Bedrock trên AWS với đầy đủ rào chắn bảo mật và kiểm soát chi phí. Môi trường kỷ luật, cởi mở tại văn phòng Bitexco cùng chuỗi sự kiện cộng đồng (*AWS Student Community Day 2026*, *AWS re:Invent Watch & Build Party*, *Cloud Mastery x FCAJ*) đã giúp bản thân trưởng thành rõ rệt về tư duy CloudOps.
 
 ---
 

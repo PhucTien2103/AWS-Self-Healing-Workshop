@@ -7,16 +7,16 @@ chapter: false
 
 # Báo cáo thực tập — AWS Self-Healing Agent
 
-### Thông tin sinh viên
+### Thông tin sinh viên:
 
 - **Họ và tên:** Phạm Phúc Tiến
 - **Số điện thoại:** 0795865240
-- **Email:** 23110339@student.hcmute.edu.vn
+- **Email:** [23110339@student.hcmute.edu.vn](mailto:23110339@student.hcmute.edu.vn)
 - **Trường:** Trường Đại học Công Nghệ Kỹ Thuật TP.HCM (HCMUTE)
 - **Chuyên ngành:** Công nghệ phần mềm
-- **Đơn vị thực tập:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
-- **Vị trí thực tập:** FCJ Cloud Intern
-- **Thời gian thực tập:** 01/10/2026 – 01/01/2027
+- **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam (Amazon Web Services Viet Nam Company Limited)
+- **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+- **Thời gian thực tập:** Từ 01/10/2026 đến 01/01/2027
 
 ---
 

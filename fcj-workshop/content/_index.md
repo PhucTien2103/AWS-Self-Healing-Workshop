@@ -7,16 +7,16 @@ chapter: false
 
 # Internship Report — AWS Self-Healing Agent
 
-### Student Information
+### Student Information:
 
 - **Full Name:** Pham Phuc Tien
 - **Phone Number:** 0795865240
-- **Email:** 23110339@student.hcmute.edu.vn
+- **Email:** [23110339@student.hcmute.edu.vn](mailto:23110339@student.hcmute.edu.vn)
 - **University:** Ho Chi Minh City University of Technology and Engineering (HCMUTE)
 - **Major:** Software Engineering
-- **Internship Company:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
-- **Internship Position:** FCJ Cloud Intern
-- **Internship Duration:** 01/10/2026 – 01/01/2027
+- **Internship Company:** Amazon Web Services Viet Nam Company Limited
+- **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+- **Internship Duration:** From 01/10/2026 to 01/01/2027
 
 ---
 

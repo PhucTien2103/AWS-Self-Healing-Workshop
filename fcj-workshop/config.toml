@@ -1,4 +1,4 @@
-baseURL = "https://mzanh289.github.io/AWS-Self-Healing/"
+baseURL = "https://phuctien2103.github.io/AWS-Self-Healing-Workshop/"
 relativeURLs = false
 canonifyURLs = true
 defaultContentLanguage = "en"
@@ -14,7 +14,7 @@ home = ["HTML", "RSS", "JSON"]
   themeVariant = "workshop"
   editURL = ""
   description = "AWS Self-Healing Agent — Event-driven incident detection, bounded evidence collection, and human-reviewed GitHub PR proposals."
-  author = "AWS Self-Healing Team"
+  author = "Phạm Phúc Tiến"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false

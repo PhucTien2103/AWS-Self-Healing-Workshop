@@ -18,10 +18,10 @@ pre: " <b> 4.2. </b> "
 ---
 
 ### Nội dung tiếp thu chính
-- **09:10 — Watch Party (AWS re:Invent 2026):** Cập nhật nhanh các công bố nổi bật về **Kiro** và xu hướng phát triển phần mềm kết hợp AI tại AWS re:Invent 2026.
-- **09:25 — Chia sẻ chuyên đề (Kiro và AI-SDLC):** Tìm hiểu quy trình phát triển phần mềm ứng dụng AI (**AI-SDLC**) theo hướng bài bản — đi từ đặc tả (spec), phân rã tác vụ, sinh mã nguồn đến kiểm soát thay đổi qua Git.
-- **09:55 — Build Time (Mini-Hackathon 90 phút):** Trực tiếp sử dụng laptop cá nhân, công cụ **Kiro** và tài khoản GitHub để xây dựng ứng dụng fullstack theo đề bài trong 90 phút thực chiến.
-- **11:25 — Giao lưu & Tổng kết:** Tham gia vòng quay may mắn, xem phần trình diễn sản phẩm và trao đổi kinh nghiệm cùng các nhóm tham dự.
+- **Watch Party (AWS re:Invent 2026):** Cập nhật nhanh các công bố nổi bật về **Kiro** và xu hướng phát triển phần mềm kết hợp AI tại AWS re:Invent 2026.
+- **Chia sẻ chuyên đề (Kiro và AI-SDLC):** Tìm hiểu quy trình phát triển phần mềm ứng dụng AI (**AI-SDLC**) theo hướng bài bản — đi từ đặc tả (spec), phân rã tác vụ, sinh mã nguồn đến kiểm soát thay đổi qua Git.
+- **Build Time (Mini-Hackathon 90 phút):** Trực tiếp sử dụng laptop cá nhân, công cụ **Kiro** và tài khoản GitHub để xây dựng ứng dụng fullstack theo đề bài trong 90 phút thực chiến.
+- **Giao lưu & Tổng kết:** Tham gia vòng quay may mắn, xem phần trình diễn sản phẩm và trao đổi kinh nghiệm cùng các nhóm tham dự.
 
 ---
 

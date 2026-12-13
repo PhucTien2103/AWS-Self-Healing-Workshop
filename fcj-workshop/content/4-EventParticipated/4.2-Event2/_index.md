@@ -17,11 +17,11 @@ pre: " <b> 4.2. </b> "
 
 ---
 
-### Key Content & Agenda Highlights
-- **09:10 — Watch Party (AWS re:Invent 2026 Highlights):** Reviewed key announcements around **Kiro** and modern AI-driven developer workflows introduced at AWS re:Invent 2026.
-- **09:25 — Technical Talk (Kiro & AI-SDLC):** Explored how **AI-assisted Software Development Life Cycle (AI-SDLC)** moves beyond ad-hoc prompting into structured specs, task decomposition, code generation, and reviewable Git workflows.
-- **09:55 — Build Time (90-Minute Mini-Hackathon):** Participated directly with my personal laptop, Kiro IDE, and GitHub account to rapidly build and iterate on a fullstack web application under time constraints.
-- **11:25 — Community Activities & Awards:** Joined the Lucky Spin, demo wrap-up, and closing networking session.
+### Key Content & Highlights
+- **Watch Party (AWS re:Invent 2026 Highlights):** Reviewed key announcements around **Kiro** and modern AI-driven developer workflows introduced at AWS re:Invent 2026.
+- **Technical Talk (Kiro & AI-SDLC):** Explored how **AI-assisted Software Development Life Cycle (AI-SDLC)** moves beyond ad-hoc prompting into structured specs, task decomposition, code generation, and reviewable Git workflows.
+- **Build Time (90-Minute Mini-Hackathon):** Participated directly with my personal laptop, Kiro IDE, and GitHub account to rapidly build and iterate on a fullstack web application under time constraints.
+- **Community Activities & Awards:** Joined the Lucky Spin, demo wrap-up, and closing networking session.
 
 ---
 

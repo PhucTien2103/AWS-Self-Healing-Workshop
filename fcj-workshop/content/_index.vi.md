@@ -17,8 +17,6 @@ chapter: false
 - **Đơn vị thực tập:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
 - **Vị trí thực tập:** FCJ Cloud Intern
 - **Thời gian thực tập:** `01/10/2026 – 01/01/2027`
-- **Địa điểm thực tập:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
-- **Quản lý chương trình (Program Manager):** Lữ Hoàn Thiện
 
 ---
 

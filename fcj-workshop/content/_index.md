@@ -17,8 +17,6 @@ chapter: false
 - **Internship Company:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
 - **Internship Position:** FCJ Cloud Intern
 - **Internship Duration:** `01/10/2026 – 01/01/2027`
-- **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
-- **Program Manager:** Lu Hoan Thien (`Lữ Hoàn Thiện`)
 
 ---
 

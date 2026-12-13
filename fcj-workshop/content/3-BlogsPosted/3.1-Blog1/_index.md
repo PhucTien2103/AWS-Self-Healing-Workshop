@@ -67,8 +67,9 @@ When a developer pushes to the production branch, GitHub Actions executes:
 
 #### 5. CloudWatch Alarms and Automated Rollback
 - Container health checks only verify that a process responds—an application can appear "healthy" while returning HTTP 5xx errors due to application bugs, database connectivity issues, or bad runtime configuration.
-- Pair CodeDeploy with **CloudWatch Alarms** tracking user-facing signals:
-  - HTTP 5xx counts and ALB error rates.
+- Pair CodeDeploy with **CloudWatch Alarms** tracking key signals such as:
+  - HTTP 5xx counts.
+  - Application Load Balancer error rates.
   - Abnormal latency spikes.
   - Failed request counts.
   - Elevated CPU or memory utilization.
@@ -104,7 +105,11 @@ When a developer pushes to the production branch, GitHub Actions executes:
 ---
 
 ### Conclusion
-A production AWS CI/CD pipeline delivers its real value by combining secretless authentication, centralized secret management, low-downtime releases, and automated recovery. GitHub OIDC provides short-lived AWS credentials, ECR stores immutable images, ECS Fargate runs serverless containers, Secrets Manager guards credentials, CodeDeploy orchestrates Blue-Green shifting, and CloudWatch alarms drive automated rollback—all reinforced by least-privilege IAM and cohesive observability.
+A production AWS CI/CD pipeline is more than building a Docker image and running a deploy command. Its real value comes from combining secretless authentication without long-lived Access Keys, centralized secret management, low- or zero-downtime releases, and automated recovery when a new release misbehaves.
+
+GitHub OIDC issues temporary AWS credentials to workflows. Amazon ECR stores immutable images, ECS Fargate runs serverless containers, AWS Secrets Manager safeguards sensitive data, AWS CodeDeploy orchestrates Blue-Green deployments, and Amazon CloudWatch supplies the signals that trigger automated rollback.
+
+This architecture reduces manual intervention, improves deployment traceability, and limits the blast radius of unstable releases. To operate reliably in production, organizations still need to design least-privilege IAM policies, meaningful health checks, calibrated alarm thresholds, logging, networking, and rollback strategies cohesively.
 
 ---
 

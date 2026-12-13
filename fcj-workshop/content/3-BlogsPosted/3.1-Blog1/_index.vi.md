@@ -108,7 +108,9 @@ Khi developer push code lên branch production, GitHub Actions có thể thực 
 ### Kết luận
 Một pipeline CI/CD production trên AWS không chỉ là build Docker image và chạy lệnh deploy. Giá trị thực sự nằm ở việc kết hợp xác thực không dùng Access Key dài hạn, quản lý secret tập trung, triển khai không hoặc ít downtime và tự động phục hồi khi phiên bản mới có vấn đề.
 
-GitHub OIDC giúp workflow nhận AWS credential tạm thời; ECR lưu trữ image; ECS Fargate chạy container; Secrets Manager bảo vệ thông tin nhạy cảm; CodeDeploy điều phối Blue-Green Deployment và CloudWatch cung cấp tín hiệu để tự động rollback. Để vận hành tốt trong production, doanh nghiệp cần thiết kế IAM least privilege, health check, alarm threshold, logging, network và chiến lược rollback một cách đồng bộ.
+GitHub OIDC giúp workflow nhận AWS credential tạm thời. ECR lưu trữ image, ECS Fargate chạy container, Secrets Manager bảo vệ thông tin nhạy cảm, CodeDeploy điều phối Blue-Green Deployment và CloudWatch cung cấp tín hiệu để tự động rollback.
+
+Mô hình này giúp giảm thao tác thủ công, tăng khả năng truy vết và hạn chế rủi ro đưa một phiên bản chưa ổn định đến toàn bộ người dùng. Tuy nhiên, để vận hành tốt trong production, doanh nghiệp vẫn cần thiết kế IAM least privilege, health check, alarm threshold, logging, network và chiến lược rollback một cách đồng bộ.
 
 ---
 

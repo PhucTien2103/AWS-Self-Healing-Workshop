@@ -52,13 +52,14 @@ Nói ngắn gọn: **502** thường nghiêng về lỗi kết nối hoặc ph�
 - Bật hoặc kiểm tra ALB access log để xem request nào timeout, target nào được chọn và thời gian xử lý ở từng giai đoạn.
 
 #### 2. Kiểm tra Target Group và Health Check
-- Vào Target Group và kiểm tra trạng thái target. Nếu target `Unhealthy`, đọc kỹ nguyên nhân health check thất bại:
-  - Sai port hoặc sai protocol HTTP/HTTPS.
+- Vào Target Group và kiểm tra trạng thái target. Nếu target `Unhealthy`, đọc nguyên nhân health check thất bại:
+  - Sai port.
+  - Sai protocol HTTP/HTTPS.
   - Sai health check path.
   - Ứng dụng trả mã khác `200`.
   - Response vượt quá thời gian cho phép.
   - Target không nhận được kết nối từ ALB.
-- Health check path nên là endpoint nhẹ, không phụ thuộc vào thao tác quá nặng hoặc database nếu không cần thiết. Một EC2 `Running` nhưng target `Unhealthy` vẫn khiến ALB không phục vụ được request.
+- Health check path nên là endpoint nhẹ, không phụ thuộc vào thao tác quá nặng hoặc database nếu không cần thiết. Một EC2 `Running` nhưng target `Unhealthy` vẫn có thể khiến ALB không phục vụ được request.
 
 #### 3. Kiểm tra Security Group và Network ACL
 - Security Group của EC2 phải cho phép inbound từ Security Group của ALB vào đúng port ứng dụng (80, 443, 8080 hoặc 3000). Không nên mở port ứng dụng cho toàn bộ Internet nếu chỉ ALB cần truy cập.
@@ -88,13 +89,16 @@ Nói ngắn gọn: **502** thường nghiêng về lỗi kết nối hoặc ph�
 - Nếu Nginx trả 502, cần phân biệt 502 do Nginx tạo ra với 502 do ALB tạo ra bằng response header và log ở cả hai lớp.
 
 #### 6. Kiểm tra Application và Dependency
-- Nếu web server còn hoạt động nhưng request vẫn timeout, kiểm tra application log và tracing:
-  - Database connection timeout hoặc query chậm.
+- Nếu web server còn hoạt động nhưng request vẫn timeout, hãy kiểm tra application log và tracing. Tập trung vào:
+  - Database connection timeout.
   - API bên thứ ba không phản hồi.
   - Deadlock hoặc thread pool bị cạn.
-  - Garbage collection quá lâu hoặc memory leak.
+  - Garbage collection quá lâu.
+  - Query chậm.
+  - Memory leak.
   - Cấu hình environment variable sai.
   - Ứng dụng khởi động chưa hoàn tất nhưng health check đã đi qua.
+- Một request có thể đi qua ALB, Security Group và Nginx thành công nhưng vẫn trả 504 vì application đang chờ database. Vì vậy, không nên chỉ nhìn trạng thái EC2 để kết luận hệ thống bình thường.
 
 #### 7. Kiểm tra tài nguyên và giới hạn hệ thống
 - CPU thấp không đồng nghĩa ứng dụng khỏe. Cần kiểm tra thêm memory, swap, disk, inode, load average, số process, số file mở và số kết nối TCP:
@@ -140,16 +144,21 @@ Response về User
 ---
 
 ### Một số lưu ý khi triển khai
-- **Health check không phải là synthetic monitoring:** Chỉ kiểm tra điều kiện tối thiểu; nên bổ sung kiểm thử endpoint thực tế và theo dõi tỷ lệ lỗi từ góc nhìn người dùng.
-- **Không mở toàn bộ port để thử nhanh:** Kiểm tra đúng Security Group reference và port cần thiết thay vì mở `0.0.0.0/0`.
-- **Không restart EC2 ngay lập tức:** Restart có thể làm mất bằng chứng trong log mà không giải quyết lỗi cấu hình hay dependency.
-- **Đồng bộ timeout:** ALB, Nginx, application server, database client và API client nên có timeout hợp lý, tránh lớp ngoài timeout trước lớp trong.
-- **Chuẩn bị quyền chẩn đoán:** Systems Manager, CloudWatch Agent và quyền đọc log giúp điều tra nhanh mà không cần mở thêm cổng quản trị.
+- **Health check không phải là synthetic monitoring:** Health check chỉ kiểm tra điều kiện tối thiểu. Nên có thêm kiểm thử endpoint thực tế và theo dõi tỷ lệ lỗi từ góc nhìn người dùng.
+- **Không mở toàn bộ port để thử nhanh:** Hãy kiểm tra đúng Security Group reference và port cần thiết thay vì mở `0.0.0.0/0`.
+- **Không restart EC2 ngay lập tức:** Restart có thể làm mất bằng chứng trong log và không giải quyết được lỗi cấu hình hoặc dependency.
+- **Đồng bộ timeout:** ALB, Nginx, application server, database client và API client nên có timeout hợp lý, tránh việc lớp ngoài timeout trước khi lớp trong hoàn tất.
+- **Theo dõi cả target và load balancer:** Cần phân biệt lỗi do ALB tạo ra với lỗi do target trả về bằng metric và access log.
+- **Chuẩn bị quyền chẩn đoán:** Systems Manager, CloudWatch Agent và quyền đọc log giúp điều tra nhanh hơn mà không cần mở thêm cổng quản trị.
 
 ---
 
 ### Kết luận
-EC2 ở trạng thái `Running` chỉ chứng minh máy ảo chưa tắt. Để xác định ứng dụng có thực sự phục vụ được người dùng hay không, cần kiểm tra toàn bộ đường đi của request từ User, ALB, Target Group, Security Group, OS, Web Server đến Application và các dependency phía sau. Cách xử lý hiệu quả nhất là loại trừ từ ngoài vào trong, kết hợp health check, CloudWatch metric, ALB access log, web server log và kiểm tra trực tiếp trên EC2 để rút ngắn thời gian khoanh vùng sự cố.
+EC2 ở trạng thái `Running` chỉ chứng minh máy ảo chưa tắt. Để xác định ứng dụng có thực sự phục vụ được người dùng hay không, cần kiểm tra toàn bộ đường đi của request từ User, ALB, Target Group, Security Group, OS, Web Server đến Application và các dependency phía sau.
+
+502 thường gợi ý lỗi kết nối hoặc phản hồi không hợp lệ; 504 thường gợi ý timeout. Nhưng cách xử lý hiệu quả nhất vẫn là loại trừ từ ngoài vào trong, kết hợp health check, CloudWatch metric, ALB access log, web server log và kiểm tra trực tiếp trên EC2.
+
+Khi được trình bày như một checklist, quy trình này giúp rút ngắn thời gian khoanh vùng sự cố và tránh các thao tác cảm tính như mở toàn bộ port hoặc reboot máy chủ ngay lập tức.
 
 ---
 

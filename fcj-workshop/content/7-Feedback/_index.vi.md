@@ -22,9 +22,8 @@ Ba tháng thực tập tại chương trình **AWS First Cloud AI Journey (FCAJ)
 
 ---
 
-### 3. Đề xuất góp ý tích cực
-- **Bổ sung thêm các buổi thực hành chuyên sâu về CloudOps doanh nghiệp:** Việc có thêm các buổi lab hướng dẫn sâu về kiến trúc đa tài khoản (AWS Organizations, Transit Gateway), chuẩn mực Infrastructure-as-Code và tích hợp GenAI trên Amazon Bedrock sẽ giúp thực tập sinh rút ngắn hơn nữa khoảng cách từ bài lab cơ bản đến dự án thực tế.
-- **Tăng cường các buổi chia sẻ định hướng nghề nghiệp & phỏng vấn kỹ thuật:** Các buổi giao lưu, giải đáp hoặc chia sẻ kinh nghiệm ứng tuyển vị trí Cloud Engineer / DevOps từ các anh chị cựu thực tập sinh và diễn giả doanh nghiệp sẽ rất hữu ích cho sinh viên năm cuối.
+### 3. Điểm cần cải thiện
+- Nhìn chung, cấu trúc chương trình, bộ tiêu chuẩn báo cáo, sự đồng hành của đội ngũ mentor và chuỗi sự kiện cộng đồng hiện tại đã rất đầy đủ, bài bản và thiết thực. Bản thân không có góp ý tiêu cực nào và mong chương trình tiếp tục duy trì chất lượng thực chiến cùng cộng đồng AWS năng động như hiện nay cho các khóa thực tập sinh tiếp theo.
 
 ---
 

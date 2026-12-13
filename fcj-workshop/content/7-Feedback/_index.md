@@ -22,9 +22,8 @@ Participating in the **AWS First Cloud AI Journey (FCAJ)** internship program at
 
 ---
 
-### 3. Constructive Suggestions
-- **More Hands-On Deep-Dive Labs on Enterprise CloudOps:** Additional guided lab sessions on multi-account architectures (AWS Organizations, Transit Gateway), Infrastructure-as-Code best practices, and GenAI integration on Amazon Bedrock would further help interns bridge the gap between foundational labs and real enterprise projects.
-- **Career & Technical Interview Sharing Sessions:** Organizing short Q&A or mock-review sessions with alumni and industry engineers would be very helpful for final-year students preparing for Cloud Engineer and DevOps roles.
+### 3. Areas for Improvement
+- Overall, the current program structure, documentation standards, mentoring support, and community workshops are already very well-organized and comprehensive. I have no major complaints and hope the program continues maintaining its current hands-on quality and active builder community for future cohorts.
 
 ---
 

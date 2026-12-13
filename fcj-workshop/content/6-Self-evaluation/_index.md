@@ -8,18 +8,18 @@ pre: " <b> 6. </b> "
 
 # Self-Evaluation
 
-During my 3-month internship (`01/10/2026 – 01/01/2027`) at **AWS First Cloud AI Journey (FCAJ)**, I evaluated my performance honestly across the **8 official FCAJ assessment criteria**:
+During the 3-month internship (01/10/2026 – 01/01/2027) at **AWS First Cloud AI Journey (FCAJ)**, below is an honest self-assessment across the **8 official FCAJ evaluation criteria**:
 
 | No. | Criterion | Rating | Detailed Self-Assessment |
 |---|---|---|---|
-| 1 | **Technical Knowledge** *(Kiến thức chuyên môn)* | **Good** *(Tốt)* | Mastered 10 core AWS services (Lambda, CloudWatch, EventBridge, DynamoDB, SQS, SNS, SSM Parameter Store, Amazon Bedrock, S3, AWS Budgets) and Terraform IaC with native S3 remote state locking (`use_lockfile = true`). Authored Technical Blog #2 on EC2/ALB HTTP 502–504 diagnostics. |
-| 2 | **Self-Learning & Research** *(Khả năng tự học & nghiên cứu)* | **Good** *(Tốt)* | Independently researched AWS Service Quotas, SSM reserved prefix behavior (`/aws`), Bedrock Converse API (`amazon.nova-lite-v1:0`), Hugo static site deployment with GitHub Actions, and AWS Well-Architected 5 Pillars. |
-| 3 | **Proactiveness** *(Tính chủ động trong công việc)* | **Good** *(Tốt)* | Proactively forked an isolated GitHub test repository (`PhucTien2103/AWS-Self-Healing`), enforced branch protection, troubleshot Bedrock quota blockers until verifying live end-to-end Bedrock execution, recorded the live Demo video, and executed safe clean-up across both AWS test accounts. |
-| 4 | **Discipline & Compliance** *(Kỷ luật & tuân thủ quy định)* | **Good** *(Tốt)* | Strictly complied with FCAJ Bitexco office regulations, attended required office sessions and 03 community events, maintained zero-secret hygiene (redacting all 12-digit Account IDs across 29 screenshots and excluding `.tfvars`/`.tfstate` from Git). |
-| 5 | **Communication Skills** *(Kỹ năng giao tiếp)* | **Fair** *(Khá)* | Communicated clearly with teammates and mentors on deployment progress, blockers, and evidence handover; aim to further sharpen live technical presentation and English speaking fluency. |
-| 6 | **Teamwork** *(Làm việc nhóm)* | **Good** *(Tốt)* | Collaborated effectively with team members (`Chau Võ Minh Danh`, `Nguyễn Huỳnh Tự`) to align on the shared architecture diagram, bilingual Proposal, 3 AWS Study Group blogs, and live AWS verification handover package. |
-| 7 | **Problem-Solving Ability** *(Năng lực giải quyết vấn đề)* | **Good** *(Tốt)* | Resolved real-world deployment issues methodically: fixed Git refspec mismatches, PowerShell 5.1 argument quoting, IPv6 Terraform provider timeouts, SSM `/aws` reserved naming restrictions, and Bedrock quota bottlenecks. |
-| 8 | **Contribution to Workshop** *(Đóng góp cho Workshop)* | **Good** *(Tốt)* | Executed the live 27-resource Terraform deployment, collected and sanitized 29 AWS Console & GitHub PR screenshots, verified live Amazon Bedrock PR #2/#3 creation, recorded the end-to-end Demo video, and published the bilingual Hugo Workshop site. |
+| 1 | **Technical Knowledge** | **Good** | Mastered 10 core AWS services (Lambda, CloudWatch, EventBridge, DynamoDB, SQS, SNS, SSM Parameter Store, Amazon Bedrock, S3, AWS Budgets) and Terraform IaC with native S3 remote state locking. Authored Technical Blog #2 on EC2/ALB HTTP 502–504 diagnostics. |
+| 2 | **Self-Learning & Research** | **Good** | Independently researched AWS Service Quotas, SSM parameter naming rules, Bedrock Converse API (Amazon Nova Lite), Hugo static site deployment with GitHub Actions, and the 5 pillars of the AWS Well-Architected Framework. |
+| 3 | **Proactiveness** | **Good** | Proactively set up an isolated GitHub test repository (PhucTien2103/AWS-Self-Healing), enforced branch protection, resolved Bedrock deployment blockers to verify live end-to-end execution, recorded the live Demo video, and executed safe clean-up. |
+| 4 | **Discipline & Compliance** | **Good** | Strictly complied with FCAJ Bitexco office regulations, attended required office sessions and 3 community events, and maintained strict security hygiene (redacting 12-digit Account IDs across all AWS Console screenshots and keeping secrets out of Git). |
+| 5 | **Communication Skills** | **Fair** | Communicated clearly with teammates and mentors on deployment progress, technical issues, and handover documentation; aim to continue improving live technical presentation and English speaking fluency. |
+| 6 | **Teamwork** | **Good** | Collaborated effectively with teammates (Chau Vo Minh Danh, Nguyen Huynh Tu) to align on the shared architecture diagram, bilingual Proposal, 3 AWS Study Group blogs, and live AWS verification evidence. |
+| 7 | **Problem-Solving Ability** | **Good** | Resolved real-world deployment issues methodically across Git, Terraform remote state locking, AWS SSM parameter naming, IAM least-privilege boundaries, and Amazon Bedrock integration. |
+| 8 | **Contribution to Workshop** | **Good** | Executed the live 27-resource Terraform deployment, collected and sanitized AWS Console and GitHub PR screenshots, verified live Amazon Bedrock PR creation, recorded the end-to-end Demo video, and published the bilingual Hugo Workshop site. |
 
 ---
 

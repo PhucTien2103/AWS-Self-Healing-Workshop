@@ -43,6 +43,6 @@ During the internship, I participated in 3 events hosted at Bitexco Financial To
 
 &emsp;**Role:** Attendee
 
-&emsp;**Description:** Enterprise CloudOps workshop covering 4 technical sessions—Shift-Left Security & Safe Release (Blue/Green, Canary), Autonomous Cloud Operations (Build, Heal, Break with AWS FIS), VPC Peering vs. AWS Transit Gateway, and Multi-AZ Resilience (Gray Failure, Static Stability, ARC Zonal Shift)—concluding with the interactive "Đồng Lòng Diệt Boss" quiz.
+&emsp;**Description:** Enterprise CloudOps workshop covering 4 technical sessions—Shift-Left Security & Safe Release (Blue/Green, Canary), Autonomous Cloud Operations (Build, Heal, Break with AWS FIS), VPC Peering vs. AWS Transit Gateway, and Multi-AZ Resilience (Gray Failure, Static Stability, ARC Zonal Shift)—concluding with the interactive Team Boss Battle quiz.
 
 &emsp;**Outcomes & Value Gained:** Deepened production CloudOps knowledge directly relevant to automated incident remediation, multi-account networking, and resilience engineering for our team's capstone project.

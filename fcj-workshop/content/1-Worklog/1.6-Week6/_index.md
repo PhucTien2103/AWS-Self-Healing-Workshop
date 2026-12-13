@@ -27,7 +27,7 @@ pre: " <b> 1.6. </b> "
 ### Week 6 Achievements
 
 - Completed the team Proposal, AWS Pricing Calculator budget, and editable draw.io architecture diagram.
-- Published Technical Blog #2 on AWS Study Group under author account Phạm Phúc Tiến.
+- Published Technical Blog #2 on AWS Study Group under author account Pham Phuc Tien.
 
 ### References
 

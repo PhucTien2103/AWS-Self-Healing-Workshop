@@ -9,14 +9,14 @@ chapter: false
 
 ### Student Information
 
-- **Full Name:** Pham Phuc Tien (`Phạm Phúc Tiến`)
-- **Phone Number:** `0795865240`
-- **Email:** `23110339@student.hcmute.edu.vn`
+- **Full Name:** Pham Phuc Tien
+- **Phone Number:** 0795865240
+- **Email:** 23110339@student.hcmute.edu.vn
 - **University:** Ho Chi Minh City University of Technology and Engineering (HCMUTE)
 - **Major:** Software Engineering
 - **Internship Company:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
 - **Internship Position:** FCJ Cloud Intern
-- **Internship Duration:** `01/10/2026 – 01/01/2027`
+- **Internship Duration:** 01/10/2026 – 01/01/2027
 
 ---
 

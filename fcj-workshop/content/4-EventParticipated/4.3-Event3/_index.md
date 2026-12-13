@@ -25,7 +25,7 @@ pre: " <b> 4.3. </b> "
    - Analyzed multi-account banking network isolation, comparing **VPC Peering** vs. **AWS Transit Gateway**, **Inspection VPCs**, and **Hybrid Cloud** connectivity (Site-to-Site VPN & AWS Direct Connect) to balance security and cost.
 4. **Collapse or Survive: When an Availability Zone (AZ) Fails — Do Hoang Hieu (LPC Co., Ltd):**
    - Explained why theoretically sound Multi-AZ designs still fail in production due to **Gray Failures**, covering **RTO / RPO / SLO**, **Static Stability**, and rapid mitigation with **Amazon Route 53 ARC Zonal Shift**.
-5. **Interactive Challenge ("Đồng Lòng Diệt Boss"):**
+5. **Interactive Challenge (Team Boss Battle Quiz):**
    - Collaborated with nearly 200 students in FCAJ's custom-built real-time quiz platform to answer enterprise CloudOps scenarios together.
 
 ---
@@ -39,4 +39,4 @@ pre: " <b> 4.3. </b> "
 ### Key Takeaways & Personal Contribution
 - Session 2 (*Build, Heal, Break — Autonomous Cloud Operations*) directly connected to our team's **AWS Self-Healing Agent**, inspiring future enhancements such as AWS FIS chaos drills and deeper automated observability.
 - Session 1 (*Blue/Green & Shift-Left Security*) and Sessions 3–4 (*Transit Gateway, Gray Failure, Static Stability*) broadened my production CloudOps perspective beyond single-service labs into enterprise resilience and multi-account architecture.
-- Actively engaged in Q&A discussions and the live "Đồng Lòng Diệt Boss" CloudOps quiz challenge.
+- Actively engaged in Q&A discussions and the live Team Boss Battle CloudOps quiz challenge.

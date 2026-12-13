@@ -10,13 +10,13 @@ chapter: false
 ### Thông tin sinh viên
 
 - **Họ và tên:** Phạm Phúc Tiến
-- **Số điện thoại:** `0795865240`
-- **Email:** `23110339@student.hcmute.edu.vn`
+- **Số điện thoại:** 0795865240
+- **Email:** 23110339@student.hcmute.edu.vn
 - **Trường:** Trường Đại học Công Nghệ Kỹ Thuật TP.HCM (HCMUTE)
 - **Chuyên ngành:** Công nghệ phần mềm
 - **Đơn vị thực tập:** Amazon Web Services Vietnam LLC — First Cloud AI Journey (FCAJ)
 - **Vị trí thực tập:** FCJ Cloud Intern
-- **Thời gian thực tập:** `01/10/2026 – 01/01/2027`
+- **Thời gian thực tập:** 01/10/2026 – 01/01/2027
 
 ---
 

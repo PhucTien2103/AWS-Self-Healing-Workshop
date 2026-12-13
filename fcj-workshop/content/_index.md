@@ -9,6 +9,8 @@ chapter: false
 
 ### Student Information:
 
+![Pham Phuc Tien](/images/avatar.jpg?width=220px)
+
 - **Full Name:** Pham Phuc Tien
 - **Phone Number:** 0795865240
 - **Email:** [23110339@student.hcmute.edu.vn](mailto:23110339@student.hcmute.edu.vn)

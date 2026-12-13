@@ -9,6 +9,8 @@ chapter: false
 
 ### Thông tin sinh viên:
 
+![Phạm Phúc Tiến](/images/avatar.jpg?width=220px)
+
 - **Họ và tên:** Phạm Phúc Tiến
 - **Số điện thoại:** 0795865240
 - **Email:** [23110339@student.hcmute.edu.vn](mailto:23110339@student.hcmute.edu.vn)

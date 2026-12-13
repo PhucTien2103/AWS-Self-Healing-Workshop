@@ -14,6 +14,7 @@ pre: " <b> 4.2. </b> "
 - **Địa điểm:** Tầng 26, Tòa nhà Bitexco, số 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
 - **Đơn vị tổ chức:** AWS Student Builder Group HUFLIT
 - **Vai trò:** Người tham dự / Thí sinh Mini-Hackathon thực chiến
+- **Kho lưu trữ sản phẩm Mini-Hackathon (xây dựng bằng Kiro):** [PhucTien2103/take-ownership](https://github.com/PhucTien2103/take-ownership)
 
 ---
 

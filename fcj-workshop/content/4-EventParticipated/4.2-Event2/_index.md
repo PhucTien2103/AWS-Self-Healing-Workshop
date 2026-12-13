@@ -14,6 +14,7 @@ pre: " <b> 4.2. </b> "
 - **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
 - **Organizer:** AWS Student Builder Group HUFLIT
 - **Role:** Attendee / Mini-Hackathon Participant
+- **Mini-Hackathon Repository (Built with Kiro):** [PhucTien2103/take-ownership](https://github.com/PhucTien2103/take-ownership)
 
 ---
 

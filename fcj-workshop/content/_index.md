@@ -18,7 +18,7 @@ chapter: false
 - **Internship Position:** FCJ Cloud Intern
 - **Internship Duration:** `01/10/2026 – 01/01/2027`
 - **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu, Saigon Ward, Ho Chi Minh City
-- **Supervisor:** Lu Hoan Thien (`Lữ Hoàn Thiện`)
+- **Program Manager:** Lu Hoan Thien (`Lữ Hoàn Thiện`)
 
 ---
 

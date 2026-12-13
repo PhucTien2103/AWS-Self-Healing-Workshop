@@ -6,31 +6,31 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Tuần 7: Kiểm thử Orchestrator (225 pytest) & AWS Student Community Day 2026 (`16/11/2026 – 21/11/2026`)
+# Tuần 7: Xây dựng Orchestrator, Kiểm thử tự động & AWS Student Community Day (16/11/2026 – 21/11/2026)
 
 ### Mục tiêu Tuần 7
 
-- Đọc hiểu toàn bộ 13 module Python trong `lambda/orchestrator/` và chạy bộ 225 bài kiểm thử `pytest`.
-- Đóng gói tệp ZIP Lambda xác định (`demo_lambda.zip`, `orchestrator_lambda.zip`) và ghi nhận mã băm SHA-256.
-- Tham dự Sự kiện 1: **AWS Student Community Day Vietnam 2026** ngày `21/11` tại tầng 26 Bitexco.
+- Kiểm tra các module bảo mật của Orchestrator Lambda (lọc bí mật, chống prompt injection, kiểm duyệt bản vá).
+- Chạy bộ kiểm thử tự động offline và đóng gói các tệp ZIP triển khai Lambda xác định.
+- Tham dự sự kiện AWS Student Community Day Vietnam 2026 tại tầng 26 Bitexco.
 
-### Nhật ký công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-| Ngày | Công việc thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Ngày 1 | Đọc kỹ các module bảo mật của `lambda/orchestrator/`: `redaction.py`, `prompt.py`, `response_validation.py`, `patch_validation.py`. | 16/11/2026 | 16/11/2026 | [Tài liệu pytest](https://docs.pytest.org/en/stable/) |
-| Ngày 2 | Chạy toàn bộ bộ kiểm thử `pytest` (`225/225` đạt) và kiểm tra `terraform fmt -check`, `terraform validate`. | 17/11/2026 | 17/11/2026 | [Terraform Validate](https://developer.hashicorp.com/terraform/cli/commands/validate) |
-| Ngày 3 | Chạy `scripts/build_lambda_packages.py` tạo gói ZIP Lambda xác định và đối chiếu mã băm SHA-256. | 18/11/2026 | 18/11/2026 | [AWS Lambda Deployment Packages](https://docs.aws.amazon.com/lambda/latest/dg/python-package.html) |
-| Ngày 4 | Đọc bộ 11 runbook bàn giao triển khai (`docs/team-deployment-handoff/`) và lập danh sách bằng chứng cần chụp. | 19/11/2026 | 19/11/2026 | [AWS Operational Excellence](https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/welcome.html) |
-| Ngày 5 | Tham dự sự kiện **AWS Student Community Day Vietnam 2026** tại tầng 26 Bitexco (chuyên đề bảo mật Cloud & cộng đồng Builder). | 21/11/2026 | 21/11/2026 | [Báo cáo Sự kiện 1](/vi/4-eventparticipated/4.1-event1/) |
+| Thứ 2 | - Nghiên cứu kiến trúc bảo mật của hàm Orchestrator Lambda:<br>&emsp; + Tự động lọc thông tin bí mật trước khi gửi LLM và ghi log<br>&emsp; + Tách ranh giới chỉ thị hệ thống với dữ liệu sự cố | 16/11/2026 | 16/11/2026 | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
+| Thứ 3 | - Tìm hiểu bộ kiểm duyệt JSON schema và rào chắn allowlist bản vá Terraform<br>- Kiểm tra cơ chế bắt buộc con người duyệt và chống tạo Pull Request trùng lặp | 17/11/2026 | 17/11/2026 | https://docs.pytest.org/en/stable/ |
+| Thứ 4 | - Thực thi trọn bộ kiểm thử đơn vị và kiểm thử hợp đồng offline<br>- Kiểm tra tính hợp lệ và định dạng mã Terraform cho cả bootstrap và ứng dụng | 18/11/2026 | 18/11/2026 | https://developer.hashicorp.com/terraform/cli/commands/validate |
+| Thứ 5 | - Đóng gói tệp ZIP triển khai xác định cho Demo Lambda và Orchestrator Lambda<br>- Đối chiếu mã băm SHA-256 và rà soát tài liệu hướng dẫn triển khai | 19/11/2026 | 20/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/python-package.html |
+| Thứ 6 | - Tham dự Sự kiện 1: AWS Student Community Day Vietnam 2026 (Tầng 26 Bitexco)<br>- Tiếp thu kinh nghiệm bảo mật Cloud doanh nghiệp và giao lưu cộng đồng Builder | 21/11/2026 | 21/11/2026 | /vi/4-eventparticipated/4.1-event1/ |
 
 ### Kết quả đạt được Tuần 7
 
-- Xác minh 225/225 bài kiểm thử offline đạt 100% và thu thập bộ bằng chứng Mốc 1 (`H-OFF-01`, `H-OFF-02`, `H-PKG-01`).
-- Hoàn thành tham dự Sự kiện 1 và lưu ảnh check-in tại tầng 26 Bitexco.
+- Xác minh toàn bộ bộ kiểm thử offline đạt 100% và đóng gói xong các tệp ZIP Lambda.
+- Hoàn tất tham dự Sự kiện 1 tại AWS Student Community Day Vietnam 2026.
 
 ### Tài liệu tham khảo
 
 - [pytest Official Documentation](https://docs.pytest.org/en/stable/)
 - [AWS Lambda Python Deployment Packages](https://docs.aws.amazon.com/lambda/latest/dg/python-package.html)
-- [Terraform Validate CLI Reference](https://developer.hashicorp.com/terraform/cli/commands/validate)
+- [Terraform Validate Reference](https://developer.hashicorp.com/terraform/cli/commands/validate)

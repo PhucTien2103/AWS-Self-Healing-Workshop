@@ -6,31 +6,31 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Week 8: GitHub Security Controls, SSM SecureString & IAM Deployer (`23/11/2026 – 27/11/2026`)
+# Week 8: GitHub Security Guardrails, SSM Secrets & IAM Setup (23/11/2026 – 27/11/2026)
 
 ### Week 8 Objectives
 
-- Fork isolated test repo `PhucTien2103/AWS-Self-Healing` and enable `main` branch protection (PR + 1 approval required).
-- Generate a least-privilege fine-grained GitHub PAT scoped strictly to 1 repo (`Contents R/W`, `Pull requests R/W`, `Metadata R`).
-- Provision encrypted SSM `SecureString` parameter (`/self-healing-agent/github-token`) and dedicated `terraform-deployer` IAM user.
+- Set up an isolated GitHub test repository with strict branch protection on the base branch.
+- Provision a least-privilege fine-grained GitHub Personal Access Token and store it encrypted in SSM Parameter Store.
+- Configure a dedicated IAM deployment user and local Terraform variable files.
 
-### Tasks Carried Out This Week
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Day 1 | Fork `PhucTien2103/AWS-Self-Healing` and configure GitHub branch protection rules on `main`. | 23/11/2026 | 23/11/2026 | [GitHub Branch Protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) |
-| Day 2 | Create fine-grained GitHub PAT with minimal permissions and capture `H-LIVE-16` evidence screenshots. | 24/11/2026 | 24/11/2026 | [GitHub Fine-Grained PAT](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) |
-| Day 3 | Create dedicated IAM user `terraform-deployer` and verify AWS CLI identity (`H-LIVE-01`). | 25/11/2026 | 25/11/2026 | [AWS IAM Users](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html) |
-| Day 4 | Resolve AWS SSM reserved `/aws` prefix restriction by storing token at `/self-healing-agent/github-token` (`SecureString`). | 26/11/2026 | 26/11/2026 | [SSM Parameter Naming](https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-paramstore-su-create.html) |
-| Day 5 | Prepare local `bootstrap.tfvars` and `terraform.tfvars` (excluded from Git) and double-check secret hygiene. | 27/11/2026 | 27/11/2026 | [Terraform Input Variables](https://developer.hashicorp.com/terraform/language/values/variables) |
+| 2 | - Prepare isolated GitHub test repository for live PR verification<br>- Enable branch protection rules on main (require Pull Request + 1 approving review) | 23/11/2026 | 23/11/2026 | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches |
+| 3 | - Create fine-grained GitHub PAT scoped strictly to the single test repository:<br>&emsp; + Contents (Read and write)<br>&emsp; + Pull requests (Read and write)<br>&emsp; + Metadata (Read-only) | 24/11/2026 | 24/11/2026 | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
+| 4 | - Create dedicated IAM deployer user in AWS and verify CLI authentication in us-east-1<br>- Review least-privilege IAM policies for Demo and Orchestrator Lambda roles | 25/11/2026 | 25/11/2026 | https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users.html |
+| 5 | - Provision encrypted SSM Parameter Store SecureString for the GitHub token<br>- Verify AWS SSM reserved naming rules and test parameter metadata retrieval | 26/11/2026 | 26/11/2026 | https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-paramstore-su-create.html |
+| 6 | - Prepare local bootstrap and application Terraform variable files (excluded from Git)<br>- Perform pre-deployment security checklist review | 27/11/2026 | 27/11/2026 | https://developer.hashicorp.com/terraform/language/values/variables |
 
 ### Week 8 Achievements
 
-- Completed all Milestone 2 security prerequisites (`H-LIVE-01`, `H-LIVE-16`, `H-GH-01`).
-- Resolved the AWS SSM `/aws` reserved parameter prefix issue cleanly via `terraform.tfvars`.
+- Established strict GitHub and AWS secret-management guardrails with zero hardcoded credentials.
+- Verified all pre-deployment security prerequisites ready for live Terraform provisioning.
 
 ### References
 
 - [GitHub Protected Branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
-- [GitHub Fine-Grained Personal Access Tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
-- [AWS SSM Parameter Store Creation Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-paramstore-su-create.html)
+- [GitHub Fine-Grained PATs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
+- [AWS SSM Parameter Store Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-paramstore-su-create.html)

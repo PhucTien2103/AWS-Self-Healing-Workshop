@@ -6,33 +6,31 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-# Tuần 1: Làm quen FCAJ, IAM & AWS CLI (`01/10/2026 – 09/10/2026`)
+# Tuần 1: Làm quen FCAJ, Nền tảng AWS & IAM (01/10/2026 – 09/10/2026)
 
 ### Mục tiêu Tuần 1
 
-- Hoàn tất đăng ký FCAJ Portal, nắm rõ nội quy văn phòng Bitexco và ghép nhóm thực tập.
-- Bật MFA bảo vệ tài khoản root AWS, tạo IAM user thay cho root và cấu hình cảnh báo AWS Budgets.
-- Cài đặt và kiểm tra công cụ AWS CLI v2, Python 3.12 và Git trên Windows.
+- Làm quen với thành viên FCAJ, nắm rõ nội quy văn phòng Bitexco và yêu cầu kỳ thực tập.
+- Hiểu tổng quan các nhóm dịch vụ cốt lõi của AWS (Compute, Storage, Networking, Database, Security).
+- Khởi tạo và bảo mật tài khoản AWS với MFA, IAM user, AWS Budgets và cài đặt AWS CLI v2.
 
-### Nhật ký công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-| Ngày | Công việc thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Ngày 1 | Tham gia nhóm WhatsApp FCAJ, đăng ký FCAJ Portal, đọc kỹ nội quy và barem chấm điểm thực tập. | 01/10/2026 | 01/10/2026 | [Nội quy FCAJ](https://hcm-rules.awsfcaj.com/) |
-| Ngày 2 | Học nền tảng AWS: Regions, Availability Zones và mô hình Trách nhiệm chung (Shared Responsibility). | 02/10/2026 | 02/10/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| Ngày 3 | Bật MFA cho tài khoản root AWS, tạo IAM user và tìm hiểu nguyên tắc đặc quyền tối thiểu. | 05/10/2026 | 05/10/2026 | [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| Ngày 4 | Cài đặt và cấu hình AWS CLI v2 (`aws configure`), xác minh danh tính qua `aws sts get-caller-identity`. | 07/10/2026 | 07/10/2026 | [AWS CLI v2 Guide](https://docs.aws.amazon.com/cli/latest/userguide/) |
-| Ngày 5 | Thiết lập cảnh báo AWS Budgets hàng tháng và tìm hiểu cấu trúc mẫu Hugo workshop của FCAJ. | 09/10/2026 | 09/10/2026 | [AWS Budgets Docs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| Thứ 2 | - Làm quen với các thành viên FCAJ và nhóm thực tập<br>- Đọc và ghi chú nội quy, quy định của đơn vị thực tập | 01/10/2026 | 01/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Thứ 3 | - Tìm hiểu hạ tầng toàn cầu AWS và các nhóm dịch vụ chính:<br>&emsp; + Compute (EC2, Lambda)<br>&emsp; + Storage (S3, EBS)<br>&emsp; + Networking (VPC)<br>&emsp; + Database (RDS, DynamoDB) | 02/10/2026 | 02/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Thứ 4 | - Khởi tạo tài khoản AWS và bật bảo mật MFA cho tài khoản root<br>- Tìm hiểu IAM Users, Roles, Policies và nguyên tắc đặc quyền tối thiểu<br>- Thực hành:<br>&emsp; + Tạo IAM user thay cho root<br>&emsp; + Cấu hình cảnh báo chi phí hàng tháng trên AWS Budgets | 05/10/2026 | 06/10/2026 | https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html |
+| Thứ 5 | - Tìm hiểu AWS Management Console và AWS CLI v2<br>- Thực hành:<br>&emsp; + Cài đặt và cấu hình AWS CLI v2<br>&emsp; + Kiểm tra danh tính truy cập qua AWS STS | 07/10/2026 | 08/10/2026 | https://docs.aws.amazon.com/cli/latest/userguide/ |
+| Thứ 6 | - Ôn tập các bài thực hành Tuần 1 và chuẩn bị môi trường Python 3.12, Git<br>- Khám phá kho tài liệu AWS Study Group và kênh YouTube | 09/10/2026 | 09/10/2026 | https://www.youtube.com/@AWSStudyGroup |
 
 ### Kết quả đạt được Tuần 1
 
-- Hoàn thiện môi trường thực hành AWS an toàn với MFA, IAM user và cảnh báo ngân sách.
-- Sẵn sàng bộ công cụ dòng lệnh (`aws-cli`, `python 3.12`, `git`) cho các bài lab.
+- Hoàn tất bảo mật tài khoản AWS với MFA, IAM user và cảnh báo ngân sách hàng tháng.
+- Cài đặt thành công AWS CLI v2 và nắm vững các khái niệm dịch vụ AWS nền tảng.
 
 ### Tài liệu tham khảo
 
-- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [AWS CLI Version 2 User Guide](https://docs.aws.amazon.com/cli/latest/userguide/)
 - [AWS Study Group — Cloud Journey](https://cloudjourney.awsstudygroup.com/)
-- [Kênh YouTube AWS Study Group](https://www.youtube.com/@AWSStudyGroup)
-- [Nhóm Facebook AWS Study Group](https://www.facebook.com/groups/660548818043427)
+- [AWS Study Group — YouTube Channel](https://www.youtube.com/@AWSStudyGroup)
+- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)

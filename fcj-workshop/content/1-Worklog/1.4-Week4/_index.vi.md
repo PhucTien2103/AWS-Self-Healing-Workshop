@@ -6,28 +6,28 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Tuần 4: Kiến trúc Serverless hướng sự kiện (Lambda, EventBridge, DynamoDB, SQS) (`26/10/2026 – 30/10/2026`)
+# Tuần 4: Kiến trúc Serverless hướng sự kiện & Nền tảng Amazon Bedrock (26/10/2026 – 30/10/2026)
 
 ### Mục tiêu Tuần 4
 
-- Phát triển hàm AWS Lambda Python 3.12 bằng `boto3` kèm IAM execution role phân quyền tối thiểu.
-- Định tuyến sự kiện chuyển trạng thái CloudWatch Alarm qua Amazon EventBridge tới Lambda bất đồng bộ.
-- Thiết kế chống chạy trùng lặp bằng điều kiện ghi DynamoDB và cô lập lỗi với hàng đợi SQS DLQ.
+- Xây dựng hàm AWS Lambda Python 3.12 kèm IAM execution role phân quyền tối thiểu.
+- Kết nối sự kiện CloudWatch Alarm tới Lambda bất đồng bộ thông qua Amazon EventBridge và SQS DLQ.
+- Nghiên cứu cơ chế ghi có điều kiện trên DynamoDB và API Amazon Bedrock Converse.
 
-### Nhật ký công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-| Ngày | Công việc thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Ngày 1 | Xây dựng và chạy thử hàm AWS Lambda Python 3.12, đọc nhật ký thực thi trên CloudWatch Logs. | 26/10/2026 | 26/10/2026 | [AWS Lambda Python Guide](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html) |
-| Ngày 2 | Tạo EventBridge rule lọc chính xác sự kiện đổi trạng thái `ALARM` của CloudWatch Alarm. | 27/10/2026 | 27/10/2026 | [Amazon EventBridge Rules](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
-| Ngày 3 | Cấu hình retry bất đồng bộ của Lambda (`2` lần) và đích nhận lỗi `on_failure` về hàng đợi SQS. | 28/10/2026 | 28/10/2026 | [Lambda Async Invocation](https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html) |
-| Ngày 4 | Thiết kế bảng DynamoDB On-Demand (`PAY_PER_REQUEST`) bật TTL và ghi khóa điều kiện (`attribute_not_exists`). | 29/10/2026 | 29/10/2026 | [DynamoDB Conditional Writes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html) |
-| Ngày 5 | Nghiên cứu API `converse` của Amazon Bedrock và kỹ thuật ép đầu ra định dạng JSON có cấu trúc. | 30/10/2026 | 30/10/2026 | [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html) |
+| Thứ 2 | - Tìm hiểu mô hình thực thi AWS Lambda, IAM role, timeout và biến môi trường<br>- Thực hành viết và gọi thử hàm Lambda chạy trên Python 3.12 | 26/10/2026 | 26/10/2026 | https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html |
+| Thứ 3 | - Tìm hiểu Amazon EventBridge event pattern và cơ chế định tuyến đích<br>- Thực hành bắt sự kiện đổi trạng thái CloudWatch Alarm để kích hoạt Lambda | 27/10/2026 | 27/10/2026 | https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html |
+| Thứ 4 | - Tìm hiểu cơ chế retry bất đồng bộ của Lambda và hàng đợi Amazon SQS DLQ<br>- Thực hành tách riêng lỗi chuyển tiếp EventBridge với lỗi thực thi trong Lambda | 28/10/2026 | 28/10/2026 | https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html |
+| Thứ 5 | - Tìm hiểu Amazon DynamoDB chế độ On-Demand, TTL và ghi có điều kiện<br>- Thực hành thiết kế cơ chế khóa điều phối (lease) chống xử lý trùng lặp | 29/10/2026 | 29/10/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html |
+| Thứ 6 | - Tìm hiểu cách gọi mô hình AI trên Amazon Bedrock qua API Converse<br>- Nghiên cứu thiết kế prompt trả về JSON có cấu trúc và cách tính chi phí token | 30/10/2026 | 30/10/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html |
 
 ### Kết quả đạt được Tuần 4
 
-- Nắm vững cơ chế hoạt động thực tế của chuỗi Alarm → EventBridge → Lambda → SQS DLQ.
-- Sẵn sàng toàn bộ khối kiến trúc Serverless nền tảng cho dự án AWS Self-Healing Agent.
+- Nắm vững mô hình kiến trúc Serverless hướng sự kiện kết hợp Lambda, EventBridge, SQS và DynamoDB.
+- Sẵn sàng nền tảng tích hợp Amazon Bedrock vào quy trình tự động hóa CloudOps.
 
 ### Tài liệu tham khảo
 

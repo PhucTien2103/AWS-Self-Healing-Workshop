@@ -6,28 +6,28 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Week 4: Event-Driven Serverless (Lambda, EventBridge, DynamoDB, SQS) (`26/10/2026 – 30/10/2026`)
+# Week 4: Event-Driven Serverless & Amazon Bedrock Foundations (26/10/2026 – 30/10/2026)
 
 ### Week 4 Objectives
 
-- Develop Python 3.12 AWS Lambda functions using `boto3` with scoped IAM execution roles.
-- Route CloudWatch Alarm state-change events via Amazon EventBridge rules to asynchronous Lambda targets.
-- Design idempotent coordination using DynamoDB conditional expressions and isolate failures with SQS Dead-Letter Queues.
+- Build Python 3.12 AWS Lambda functions with least-privilege IAM execution roles.
+- Connect CloudWatch Alarms to Lambda asynchronously through Amazon EventBridge and SQS Dead-Letter Queues.
+- Study DynamoDB conditional writes and Amazon Bedrock Converse API for structured JSON responses.
 
-### Tasks Carried Out This Week
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Day 1 | Build and test Python 3.12 Lambda functions locally and inspect execution logs in CloudWatch. | 26/10/2026 | 26/10/2026 | [AWS Lambda Python Guide](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html) |
-| Day 2 | Create an EventBridge rule matching `aws.cloudwatch` Alarm State Change (`ALARM`) events. | 27/10/2026 | 27/10/2026 | [Amazon EventBridge Rules](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html) |
-| Day 3 | Configure Lambda asynchronous invocation retries (`maximum_retry_attempts = 2`) and SQS on-failure destination. | 28/10/2026 | 28/10/2026 | [Lambda Async Invocation](https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html) |
-| Day 4 | Design a DynamoDB On-Demand (`PAY_PER_REQUEST`) table with TTL and conditional lease writes (`attribute_not_exists`). | 29/10/2026 | 29/10/2026 | [DynamoDB Conditional Writes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html) |
-| Day 5 | Study Amazon Bedrock `converse` API request/response formats and structured JSON output prompting. | 30/10/2026 | 30/10/2026 | [Amazon Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html) |
+| 2 | - Learn AWS Lambda execution model, IAM roles, timeouts, and environment variables<br>- Practice writing and invoking a Python 3.12 Lambda function | 26/10/2026 | 26/10/2026 | https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html |
+| 3 | - Learn Amazon EventBridge event patterns and targets<br>- Practice routing CloudWatch Alarm state-change events to Lambda | 27/10/2026 | 27/10/2026 | https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html |
+| 4 | - Learn Lambda asynchronous retries and Amazon SQS Dead-Letter Queues<br>- Practice separating EventBridge delivery failures from Lambda execution failures | 28/10/2026 | 28/10/2026 | https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html |
+| 5 | - Learn Amazon DynamoDB On-Demand billing, TTL, and conditional writes<br>- Practice implementing an idempotency lease pattern to prevent duplicate runs | 29/10/2026 | 29/10/2026 | https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithItems.html |
+| 6 | - Learn Amazon Bedrock model invocation via Converse API<br>- Study prompt design for structured JSON outputs and token cost estimation | 30/10/2026 | 30/10/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html |
 
 ### Week 4 Achievements
 
-- Verified event-driven Alarm → EventBridge → Lambda → SQS DLQ mechanics.
-- Established the serverless building blocks for the upcoming AWS Self-Healing Agent project.
+- Built hands-on familiarity with event-driven serverless patterns across Lambda, EventBridge, SQS, and DynamoDB.
+- Prepared technical readiness for integrating Amazon Bedrock into an automated CloudOps workflow.
 
 ### References
 

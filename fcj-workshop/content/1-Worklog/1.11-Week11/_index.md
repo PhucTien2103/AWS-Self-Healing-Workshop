@@ -6,28 +6,31 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Week 11: Bilingual Workshop Documentation, Cost Analysis & Clean-Up (`14/12/2026 – 18/12/2026`)
+# Week 11: Bilingual Workshop Documentation, Cost Review & Clean-Up (14/12/2026 – 18/12/2026)
 
 ### Week 11 Objectives
-- Build and publish the bilingual (`EN / VI`) Hugo Workshop documentation site via GitHub Actions.
-- Complete the AWS Well-Architected Framework review, AWS Pricing Calculator cost estimation, and sanitized AWS Console evidence documentation.
-- Execute the documented Terraform resource clean-up procedure and verify zero residual charges.
 
-### Tasks Carried Out This Week
+- Build and publish the bilingual (EN/VI) Hugo Workshop documentation site via GitHub Actions.
+- Complete the AWS Well-Architected 5 Pillars alignment, AWS Pricing Calculator breakdown, and sanitized AWS Console evidence.
+- Execute safe Terraform resource clean-up and verify zero remaining billable resources.
+
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Day 1 | Set up the bilingual Hugo Workshop site structure and configure automated deployment with GitHub Actions to GitHub Pages. | 14/12/2026 | 14/12/2026 | [Hugo Documentation](https://gohugo.io/documentation/) |
-| Day 2 | Write step-by-step Terraform deployment and verification guides accompanied by sanitized AWS Console screenshots (Account IDs redacted). | 15/12/2026 | 15/12/2026 | [FCJ Workshop Template](https://github.com/thienluhoan/fcj-workshop-template) |
-| Day 3 | Review the deployed architecture against the 5 pillars of the AWS Well-Architected Framework and finalize the AWS Pricing Calculator cost estimate. | 16/12/2026 | 16/12/2026 | [AWS Pricing Calculator](https://calculator.aws/) |
-| Day 4 | Finalize the technical project summary, editable architecture diagram, and operational recovery documentation (SQS DLQs, DynamoDB leases, patch guardrails). | 17/12/2026 | 17/12/2026 | [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
-| Day 5 | Execute the Terraform clean-up checklist to remove demo AWS resources safely and verify zero remaining billable infrastructure. | 18/12/2026 | 18/12/2026 | [Terraform Destroy Reference](https://developer.hashicorp.com/terraform/cli/commands/destroy) |
+| 2 | - Build bilingual Hugo Workshop site using the official FCJ template<br>- Configure automated GitHub Actions deployment to GitHub Pages | 14/12/2026 | 14/12/2026 | https://gohugo.io/documentation/ |
+| 3 | - Write step-by-step Terraform deployment and live testing instructions<br>- Sanitize AWS Console screenshots (redacting 12-digit Account IDs) and embed Demo video | 15/12/2026 | 15/12/2026 | https://github.com/thienluhoan/fcj-workshop-template |
+| 4 | - Review architecture alignment across all 5 AWS Well-Architected Pillars<br>- Finalize itemized monthly cost breakdown using AWS Pricing Calculator | 16/12/2026 | 16/12/2026 | https://calculator.aws/ |
+| 5 | - Document incident recovery procedures (dual SQS DLQs, DynamoDB leases, patch guardrails)<br>- Finalize technical project summary and architecture XML package | 17/12/2026 | 17/12/2026 | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html |
+| 6 | - Execute Terraform clean-up checklist to remove demo AWS resources safely<br>- Confirm zero active billable resources across Lambda, DynamoDB, SQS, and S3 | 18/12/2026 | 18/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/destroy |
 
 ### Week 11 Achievements
-- Published the complete bilingual Workshop documentation site with verified screenshots, cost breakdown, and embedded Demo video.
-- Verified clean AWS resource decommissioning with zero unexpected billing.
+
+- Published the complete bilingual Workshop documentation site with zero broken links.
+- Completed safe AWS resource decommissioning with zero residual cloud costs.
 
 ### References
+
 - [Hugo Official Documentation](https://gohugo.io/documentation/)
 - [AWS Pricing Calculator](https://calculator.aws/)
-- [Terraform Destroy Documentation](https://developer.hashicorp.com/terraform/cli/commands/destroy)
+- [Terraform Destroy Reference](https://developer.hashicorp.com/terraform/cli/commands/destroy)

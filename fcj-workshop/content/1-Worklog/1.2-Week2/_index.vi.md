@@ -6,28 +6,28 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Tuần 2: Mạng AWS (VPC) & Nền tảng EC2/ALB (`12/10/2026 – 16/10/2026`)
+# Tuần 2: Amazon VPC, EC2 & Application Load Balancer (12/10/2026 – 16/10/2026)
 
 ### Mục tiêu Tuần 2
 
-- Nắm vững thiết kế CIDR của Amazon VPC, Public/Private Subnet, Route Table, IGW và NAT Gateway.
-- Phân biệt Security Group (stateful) và Network ACL (stateless, bao gồm ephemeral ports).
-- Triển khai ứng dụng web trên EC2 sau Application Load Balancer và kiểm tra Target Group health check.
+- Thiết kế Amazon VPC đa vùng (Multi-AZ) gồm Public/Private Subnet, Route Table và Internet Gateway.
+- Phân biệt cơ chế hoạt động giữa Security Group (stateful) và Network ACL (stateless).
+- Triển khai EC2 phía sau Application Load Balancer và thực hành chẩn đoán lỗi HTTP 502/504.
 
-### Nhật ký công việc trong tuần
+### Các công việc cần triển khai trong tuần này
 
-| Ngày | Công việc thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Ngày 1 | Tạo custom VPC gồm 2 Public Subnet và 2 Private Subnet trải trên 2 Availability Zones. | 12/10/2026 | 12/10/2026 | [Amazon VPC Guide](https://docs.aws.amazon.com/vpc/latest/userguide/) |
-| Ngày 2 | Cấu hình Route Table, Internet Gateway, tham chiếu Security Group và luật NACL hai chiều. | 13/10/2026 | 13/10/2026 | [Security Groups & NACLs](https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html) |
-| Ngày 3 | Khởi chạy EC2 và kết nối quản trị qua AWS Systems Manager Session Manager (không mở SSH công khai). | 14/10/2026 | 14/10/2026 | [SSM Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html) |
-| Ngày 4 | Cấu hình Application Load Balancer, Target Group health check và thử nghiệm tình huống lỗi HTTP 502/504. | 15/10/2026 | 15/10/2026 | [ALB Troubleshooting](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html) |
-| Ngày 5 | Dọn dẹp tài nguyên EC2/ALB thực hành và tổng hợp ghi chú chẩn đoán từ ngoài vào trong làm tư liệu viết Blog. | 16/10/2026 | 16/10/2026 | [ALB CloudWatch Metrics](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-cloudwatch-metrics.html) |
+| Thứ 2 | - Tìm hiểu kiến thức nền tảng về mạng Amazon VPC:<br>&emsp; + Dải địa chỉ CIDR và chia subnet<br>&emsp; + Public Subnet và Private Subnet<br>&emsp; + Route Table và Internet Gateway | 12/10/2026 | 12/10/2026 | https://docs.aws.amazon.com/vpc/latest/userguide/ |
+| Thứ 3 | - Tìm hiểu lớp bảo mật mạng trên AWS:<br>&emsp; + Security Group (stateful)<br>&emsp; + Network ACL (stateless) và ephemeral ports<br>- Thực hành dựng custom VPC trên 2 Availability Zones | 13/10/2026 | 13/10/2026 | https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html |
+| Thứ 4 | - Tìm hiểu cơ bản Amazon EC2 (Instance types, AMI, EBS) và AWS Systems Manager<br>- Thực hành:<br>&emsp; + Khởi chạy máy chủ web trên EC2<br>&emsp; + Kết nối quản trị an toàn qua SSM Session Manager không mở SSH công khai | 14/10/2026 | 14/10/2026 | https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html |
+| Thứ 5 | - Tìm hiểu Application Load Balancer, Target Group và Health Check<br>- Thực hành:<br>&emsp; + Điều hướng lưu lượng qua ALB tới EC2<br>&emsp; + Giả lập và phân biệt lỗi HTTP 502 với HTTP 504 | 15/10/2026 | 15/10/2026 | https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html |
+| Thứ 6 | - Phân tích các metric CloudWatch của ALB (ELB 5XX và Target 5XX)<br>- Dọn dẹp toàn bộ tài nguyên EC2 và ALB thực hành để tránh phát sinh phí | 16/10/2026 | 16/10/2026 | https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-cloudwatch-metrics.html |
 
 ### Kết quả đạt được Tuần 2
 
-- Triển khai và chẩn đoán thành công mô hình Multi-AZ VPC + ALB + EC2 kết hợp SSM Session Manager.
-- Nắm chắc phương pháp phân biệt lỗi 502/504 từ ALB với lỗi 5xx phát sinh từ ứng dụng đích.
+- Dựng và kiểm thử thành công mô hình Multi-AZ VPC + EC2 + ALB kết hợp SSM Session Manager.
+- Nắm chắc quy trình chẩn đoán lỗi HTTP 502 Bad Gateway và HTTP 504 Gateway Timeout từ ngoài vào trong.
 
 ### Tài liệu tham khảo
 

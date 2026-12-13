@@ -6,33 +6,31 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-# Week 1: FCAJ Onboarding, IAM & AWS CLI (`01/10/2026 – 09/10/2026`)
+# Week 1: FCAJ Onboarding, AWS Core Concepts & IAM (01/10/2026 – 09/10/2026)
 
 ### Week 1 Objectives
 
-- Complete FCAJ Portal registration, Bitexco office rules orientation, and team formation.
-- Secure AWS root account with MFA, create non-root IAM user, and configure AWS Budgets alerts.
-- Install and verify AWS CLI v2, Python 3.12, and Git toolchain on Windows.
+- Get acquainted with FCAJ members, Bitexco office regulations, and internship requirements.
+- Understand core AWS service groups (Compute, Storage, Networking, Database, Security).
+- Create and secure an AWS account with MFA, IAM users, AWS Budgets, and AWS CLI v2.
 
-### Tasks Carried Out This Week
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| Day 1 | Join FCAJ WhatsApp group, register FCAJ Portal, review HCM internship rules & scoring rubric. | 01/10/2026 | 01/10/2026 | [FCAJ Rules](https://hcm-rules.awsfcaj.com/) |
-| Day 2 | Study AWS Cloud Practitioner foundations: Regions, Availability Zones, and Shared Responsibility Model. | 02/10/2026 | 02/10/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| Day 3 | Enable MFA on AWS root account, create IAM admin/deployer user with least-privilege principles. | 05/10/2026 | 05/10/2026 | [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
-| Day 4 | Configure AWS CLI v2 profiles (`aws configure`), verify identity via `aws sts get-caller-identity`. | 07/10/2026 | 07/10/2026 | [AWS CLI v2 Guide](https://docs.aws.amazon.com/cli/latest/userguide/) |
-| Day 5 | Set up monthly AWS Cost Budget alerts and review FCAJ Hugo workshop template structure. | 09/10/2026 | 09/10/2026 | [AWS Budgets Docs](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html) |
+| 2 | - Get acquainted with FCAJ members and teammates<br>- Read and take note of internship rules and regulations | 01/10/2026 | 01/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | - Learn about AWS global infrastructure and core service groups:<br>&emsp; + Compute (EC2, Lambda)<br>&emsp; + Storage (S3, EBS)<br>&emsp; + Networking (VPC)<br>&emsp; + Database (RDS, DynamoDB) | 02/10/2026 | 02/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 4 | - Create AWS account and secure root user with MFA<br>- Learn about IAM Users, Roles, Policies, and Least Privilege<br>- Practice:<br>&emsp; + Create non-root IAM user<br>&emsp; + Configure AWS Budgets monthly cost alert | 05/10/2026 | 06/10/2026 | https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html |
+| 5 | - Learn about AWS Management Console and AWS CLI v2<br>- Practice:<br>&emsp; + Install and configure AWS CLI v2<br>&emsp; + Verify caller identity via STS | 07/10/2026 | 08/10/2026 | https://docs.aws.amazon.com/cli/latest/userguide/ |
+| 6 | - Review Week 1 labs and prepare Python 3.12 & Git environment<br>- Explore AWS Study Group learning portal and YouTube channel | 09/10/2026 | 09/10/2026 | https://www.youtube.com/@AWSStudyGroup |
 
 ### Week 1 Achievements
 
-- Secured AWS lab environment with MFA, IAM user, and active budget alerting.
-- Verified local CLI toolchain (`aws-cli`, `python 3.12`, `git`) ready for hands-on labs.
+- Secured AWS account with MFA, non-root IAM user, and active monthly budget alerts.
+- Configured local AWS CLI v2 and established core cloud fundamentals.
 
 ### References
 
-- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [AWS CLI Version 2 User Guide](https://docs.aws.amazon.com/cli/latest/userguide/)
 - [AWS Study Group — Cloud Journey](https://cloudjourney.awsstudygroup.com/)
 - [AWS Study Group — YouTube Channel](https://www.youtube.com/@AWSStudyGroup)
-- [AWS Study Group — Facebook Community](https://www.facebook.com/groups/660548818043427)
+- [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)

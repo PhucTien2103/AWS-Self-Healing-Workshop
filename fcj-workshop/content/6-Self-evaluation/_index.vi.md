@@ -6,23 +6,28 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-# Tự đánh giá quá trình thực tập
+Trong suốt thời gian thực tập tại **Công ty TNHH Amazon Web Services Viet Nam (Workforce Bootcamp - First Cloud AI Journey)** từ **01/10/2026** đến **01/01/2027**, bản thân đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức chuyên ngành vào môi trường điện toán đám mây thực tế.  
+Trong kỳ thực tập, đã tham gia xây dựng và triển khai dự án **AWS Self-Healing Agent**, qua đó cải thiện rõ rệt kỹ năng thiết kế AWS Serverless, Terraform Infrastructure-as-Code, bảo mật đám mây, xử lý sự cố và trình bày tài liệu kỹ thuật.
 
-Sau 3 tháng thực tập (`01/10/2026 – 01/01/2027`) tại chương trình **AWS First Cloud AI Journey (FCAJ)**, dưới đây là bảng tự đánh giá trung thực quá trình làm việc theo đúng **08 tiêu chí đánh giá của FCAJ**:
+Để phản ánh khách quan quá trình thực tập, dưới đây là bảng tự đánh giá dựa trên các tiêu chí:
 
-| STT | Tiêu chí đánh giá | Mức đánh giá | Nhận xét chi tiết |
-|---|---|---|---|
-| 1 | **Kiến thức chuyên môn** | **Tốt** | Nắm vững và triển khai thực tế 10 dịch vụ AWS cốt lõi (Lambda, CloudWatch, EventBridge, DynamoDB, SQS, SNS, SSM Parameter Store, Amazon Bedrock, S3, AWS Budgets) cùng Terraform IaC với S3 remote state (`use_lockfile = true`). Viết và đăng tải Blog kỹ thuật số 2 về chẩn đoán lỗi EC2/ALB 502–504. |
-| 2 | **Khả năng tự học & nghiên cứu** | **Tốt** | Chủ động tra cứu tài liệu chính thức AWS về Service Quotas, quy tắc tiền tố dự trữ SSM (`/aws`), API Bedrock Converse (`amazon.nova-lite-v1:0`), triển khai Hugo Workshop bằng GitHub Actions và 5 trụ cột AWS Well-Architected Framework. |
-| 3 | **Tính chủ động trong công việc** | **Tốt** | Chủ động tạo kho lưu trữ GitHub thử nghiệm cô lập (`PhucTien2103/AWS-Self-Healing`), bật bảo vệ nhánh `main`, tìm giải pháp xử lý triệt để rào cản hạn mức Bedrock để chạy thật 100%, tự quay Video Demo đầu-cuối và thực hiện dọn dẹp tài nguyên an toàn trên cả 2 tài khoản AWS. |
-| 4 | **Kỷ luật & tuân thủ quy định** | **Tốt** | Tuân thủ nghiêm túc nội quy văn phòng FCAJ tại Bitexco, tham gia đầy đủ các buổi lên văn phòng và 03 sự kiện cộng đồng; tuân thủ kỷ luật bảo mật (che toàn bộ Account ID 12 số trên 29 ảnh bằng chứng, không đưa `.tfvars`/`.tfstate`/token lên Git). |
-| 5 | **Kỹ năng giao tiếp** | **Khá** | Trao đổi rõ ràng với trưởng nhóm, thành viên và mentor về tiến độ triển khai, lỗi phát sinh và bàn giao tài liệu; cần tiếp tục rèn luyện thêm khả năng thuyết trình kỹ thuật trực tiếp và phản xạ tiếng Anh chuyên ngành. |
-| 6 | **Làm việc nhóm (Teamwork)** | **Tốt** | Phối hợp chặt chẽ cùng các thành viên nhóm (`Chau Võ Minh Danh`, `Nguyễn Huỳnh Tự`) trong việc thống nhất sơ đồ kiến trúc, hoàn thiện Proposal 8 mục, đăng đủ 03 bài Blog trên AWS Study Group và đóng gói báo cáo bàn giao chung. |
-| 7 | **Năng lực giải quyết vấn đề** | **Tốt** | Xử lý có hệ thống nhiều lỗi thực tế trong quá trình triển khai: lỗi refspec Git, tách tham số trên Windows PowerShell 5.1, lỗi tải provider Terraform qua IPv6, giới hạn tên tham số `/aws` của SSM và xử lý hạn mức Amazon Bedrock. |
-| 8 | **Đóng góp cho Workshop** | **Tốt** | Trực tiếp thực thi triển khai 27 tài nguyên Terraform lên AWS, thu thập và xử lý che thông tin nhạy cảm cho 29 ảnh bằng chứng AWS Console/GitHub, xác minh luồng Amazon Bedrock thật mở PR #2/#3, quay Video Demo và xuất bản trang Workshop song ngữ. |
+| STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ✅ | ☐ | ☐ |
+| 2 | **Khả năng học hỏi** | Tiếp thu kiến thức mới, học hỏi nhanh | ✅ | ☐ | ☐ |
+| 3 | **Chủ động** | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn | ✅ | ☐ | ☐ |
+| 4 | **Tinh thần trách nhiệm** | Hoàn thành công việc đúng hạn, đảm bảo chất lượng | ✅ | ☐ | ☐ |
+| 5 | **Kỷ luật** | Tuân thủ giờ giấc, nội quy, quy trình làm việc | ✅ | ☐ | ☐ |
+| 6 | **Tính cầu tiến** | Sẵn sàng nhận góp ý và cải thiện bản thân | ✅ | ☐ | ☐ |
+| 7 | **Giao tiếp** | Trình bày ý tưởng, báo cáo công việc rõ ràng | ☐ | ✅ | ☐ |
+| 8 | **Hợp tác nhóm** | Làm việc hiệu quả với các thành viên trong nhóm | ✅ | ☐ | ☐ |
+| 9 | **Ứng xử chuyên nghiệp** | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc | ✅ | ☐ | ☐ |
+| 10 | **Tư duy giải quyết vấn đề** | Nhận diện vấn đề, đề xuất giải pháp và xử lý sự cố | ✅ | ☐ | ☐ |
+| 11 | **Đóng góp vào dự án/tổ chức** | Hiệu quả công việc, triển khai thực tế và hỗ trợ nhóm | ✅ | ☐ | ☐ |
+| 12 | **Tổng thể** | Đánh giá chung về toàn bộ quá trình thực tập | ✅ | ☐ | ☐ |
 
----
+### Cần cải thiện
 
-### Tổng kết và định hướng cải thiện
-- **Điểm mạnh:** Khả năng thực hành triển khai thực tế tốt với AWS Serverless, Terraform IaC, tư duy bảo mật kỹ lưỡng và kiên trì xử lý sự cố hạ tầng.
-- **Điểm cần cải thiện:** Tiếp tục đào sâu kiến trúc đa tài khoản (AWS Organizations, Transit Gateway), quản trị container trên Amazon EKS và kiểm thử độ bền hệ thống bằng Chaos Engineering (AWS FIS).
+* Tiếp tục rèn luyện kỹ năng giao tiếp kỹ thuật và phản xạ tiếng Anh chuyên ngành trong môi trường doanh nghiệp.
+* Đào sâu hơn về kiến trúc mạng đa tài khoản (AWS Organizations, Transit Gateway) và quản trị container trên Amazon EKS.
+* Rèn luyện thêm kỹ năng phân tích và xử lý các kịch bản sự cố CloudOps phức tạp hơn.

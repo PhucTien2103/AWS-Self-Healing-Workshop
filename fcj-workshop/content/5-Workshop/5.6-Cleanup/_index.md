@@ -47,28 +47,43 @@ When you finish testing and grading:
 1. Disable the EventBridge rule (`aws-self-healing-agent-demo-alarm-rule`) so no new Lambda runs are triggered.
 2. Check any remaining messages in both SQS queues and close or disposition test Pull Requests on GitHub.
 3. Revoke the temporary fine-grained GitHub PAT and delete `/self-healing-agent/github-token` in SSM Parameter Store.
-4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform destroy`, review the full destruction plan (`Plan: 0 to add, 0 to change, 27 to destroy.`), and confirm all 27 resources are destroyed cleanly:
+4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform destroy`, audit the full destruction plan across all 27 resources (`Plan: 0 to add, 0 to change, 27 to destroy.`), and confirm zero residual resources remain:
 
-![Terraform Destroy — Part 1/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-01.png)
-![Terraform Destroy — Part 2/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-02.png)
-![Terraform Destroy — Part 3/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-03.png)
-![Terraform Destroy — Part 4/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-04.png)
-![Terraform Destroy — Part 5/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-05.png)
-![Terraform Destroy — Part 6/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-06.png)
-![Terraform Destroy — Part 7/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-07.png)
-![Terraform Destroy — Part 8/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-08.png)
-![Terraform Destroy — Part 9/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-09.png)
-![Terraform Destroy — Part 10/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-10.png)
-![Terraform Destroy — Part 11/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-11.png)
-![Terraform Destroy — Part 12/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-12.png)
-![Terraform Destroy — Part 13/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-13.png)
-![Terraform Destroy — Part 14/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-14.png)
-![Terraform Destroy — Part 15/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-15.png)
-![Terraform Destroy — Part 16/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-16.png)
-![Terraform Destroy — Part 17/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-17.png)
-![Terraform Destroy — Part 18/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-18.png)
-![Terraform Destroy — Part 19/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-19.png)
-![Terraform Destroy — Part 20/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-20.png)
-![Terraform Destroy — Part 21/21: Destroy Complete (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-21.png)
+##### 3.1. Destruction Plan — CloudWatch Log Groups & 8 Metric Alarms (Part 1–7)
+- Reviews removal of the EventBridge target, both CloudWatch Log Groups (`demo`, `orchestrator`), and all 8 CloudWatch Metric Alarms (coordination throttles, demo errors, EventBridge DLQ/failed invocations, Lambda destination failures, and Orchestrator async/runtime errors).
+
+![Terraform Destroy 1/21 — EventBridge Target, Log Groups & Coordination Throttle Alarm](/images/5-workshop/H-DESTROY-STEP-01.png)
+![Terraform Destroy 2/21 — Demo Errors & EventBridge DLQ Delivery Alarms](/images/5-workshop/H-DESTROY-STEP-02.png)
+![Terraform Destroy 3/21 — EventBridge DLQ Messages Alarm](/images/5-workshop/H-DESTROY-STEP-03.png)
+![Terraform Destroy 4/21 — EventBridge Failed Invocations Alarm](/images/5-workshop/H-DESTROY-STEP-04.png)
+![Terraform Destroy 5/21 — Lambda Destination Delivery Failure Alarm](/images/5-workshop/H-DESTROY-STEP-05.png)
+![Terraform Destroy 6/21 — Orchestrator Async Failures & Runtime Error Alarms](/images/5-workshop/H-DESTROY-STEP-06.png)
+![Terraform Destroy 7/21 — Completing CloudWatch Alarms Review](/images/5-workshop/H-DESTROY-STEP-07.png)
+
+##### 3.2. Destruction Plan — DynamoDB Table & Scoped IAM Roles/Policies (Part 8–12)
+- Reviews teardown of the On-Demand DynamoDB coordination table (`aws-self-healing-agent-incident-coordination`), both isolated IAM execution roles, and the least-privilege inline JSON policies (`logs:FilterLogEvents`, `ssm:GetParameter`, `dynamodb:*Item`, `sqs:SendMessage`, and `bedrock:InvokeModel` on `amazon.nova-lite-v1:0`).
+
+![Terraform Destroy 8/21 — DynamoDB Incident Coordination Table](/images/5-workshop/H-DESTROY-STEP-08.png)
+![Terraform Destroy 9/21 — Demo Lambda IAM Role](/images/5-workshop/H-DESTROY-STEP-09.png)
+![Terraform Destroy 10/21 — Orchestrator IAM Role](/images/5-workshop/H-DESTROY-STEP-10.png)
+![Terraform Destroy 11/21 — Demo Lambda Inline Policy](/images/5-workshop/H-DESTROY-STEP-11.png)
+![Terraform Destroy 12/21 — Orchestrator Least-Privilege Inline Policy (Bedrock, SSM, DynamoDB, SQS)](/images/5-workshop/H-DESTROY-STEP-12.png)
+
+##### 3.3. Destruction Plan — Lambda Functions, SNS Topic & Encrypted SQS DLQs (Part 13–18)
+- Reviews teardown of both Python 3.12 Lambda functions, the async invoke config, EventBridge invoke permission, the operations SNS Topic and email subscription, and both encrypted SQS Dead-Letter Queues (`orchestrator-async-failure-dlq` and `orchestrator-eventbridge-dlq`).
+
+![Terraform Destroy 13/21 — Demo Lambda Function](/images/5-workshop/H-DESTROY-STEP-13.png)
+![Terraform Destroy 14/21 — Orchestrator Lambda Function](/images/5-workshop/H-DESTROY-STEP-14.png)
+![Terraform Destroy 15/21 — Async Invoke Config & EventBridge Permission](/images/5-workshop/H-DESTROY-STEP-15.png)
+![Terraform Destroy 16/21 — Operations SNS Topic](/images/5-workshop/H-DESTROY-STEP-16.png)
+![Terraform Destroy 17/21 — SNS Email Subscription & Async Failure SQS DLQ](/images/5-workshop/H-DESTROY-STEP-17.png)
+![Terraform Destroy 18/21 — EventBridge SQS DLQ](/images/5-workshop/H-DESTROY-STEP-18.png)
+
+##### 3.4. Execution Summary & Verified Zero-Resource Teardown (Part 19–21)
+- Confirms `Plan: 0 to add, 0 to change, 27 to destroy.`, executes dependency-ordered deletion across all 27 AWS resources, and concludes with **`Destroy complete! Resources: 27 destroyed.`** (all Account IDs redacted).
+
+![Terraform Destroy 19/21 — SQS Queue Policy & 27-Resource Destroy Summary](/images/5-workshop/H-DESTROY-STEP-19.png)
+![Terraform Destroy 20/21 — Live Destruction Progress Across All Services](/images/5-workshop/H-DESTROY-STEP-20.png)
+![Terraform Destroy 21/21 — Destroy Complete: 27 Resources Destroyed](/images/5-workshop/H-DESTROY-STEP-21.png)
 
 5. Back up or retain the S3 remote state bucket (`sh-tfstate-phuctien-us-east-1-2026`) before removing `terraform/bootstrap/`.

@@ -47,5 +47,10 @@ When you finish testing and grading:
 1. Disable the EventBridge rule (`aws-self-healing-agent-demo-alarm-rule`) so no new Lambda runs are triggered.
 2. Check any remaining messages in both SQS queues and close or disposition test Pull Requests on GitHub.
 3. Revoke the temporary fine-grained GitHub PAT and delete `/self-healing-agent/github-token` in SSM Parameter Store.
-4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform plan -destroy`, review the plan, and apply cleanup.
+4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform destroy`, review the `Plan: 0 to add, 0 to change, 27 to destroy.` summary, and confirm all 27 resources are destroyed cleanly:
+
+![Terraform Destroy — Plan and Destruction Progress (Account IDs Redacted)](/images/5-workshop/H-DESTROY-01_destroy-plan-progress.png)
+
+![Terraform Destroy Complete — 27 Resources Destroyed (Account IDs Redacted)](/images/5-workshop/H-DESTROY-02_destroy-complete.png)
+
 5. Back up or retain the S3 remote state bucket (`sh-tfstate-phuctien-us-east-1-2026`) before removing `terraform/bootstrap/`.

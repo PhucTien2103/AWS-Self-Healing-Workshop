@@ -47,5 +47,10 @@ Sau khi hoàn tất trình diễn và đánh giá:
 1. Vô hiệu hóa EventBridge rule (`aws-self-healing-agent-demo-alarm-rule`) để ngăn các lần kích hoạt mới.
 2. Kiểm tra toàn bộ tin nhắn còn tồn đọng trong 2 hàng đợi SQS và đóng các Pull Request thử nghiệm trên GitHub.
 3. Thu hồi (revoke) GitHub PAT tạm thời và xóa tham số `/self-healing-agent/github-token` trong SSM Parameter Store.
-4. Gỡ `prevent_destroy` thông qua bản thay đổi đã kiểm duyệt, chạy `terraform -chdir=terraform plan -destroy`, kiểm tra danh sách tài nguyên sẽ xóa rồi mới thực thi `apply`.
+4. Gỡ `prevent_destroy` thông qua bản thay đổi đã kiểm duyệt, chạy `terraform -chdir=terraform destroy`, kiểm tra dòng tổng kết `Plan: 0 to add, 0 to change, 27 to destroy.` và xác nhận toàn bộ 27 tài nguyên đã được xóa sạch:
+
+![Terraform Destroy — Kế hoạch và tiến trình dọn dẹp 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-DESTROY-01_destroy-plan-progress.png)
+
+![Terraform Destroy Complete — Đã xóa sạch 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-DESTROY-02_destroy-complete.png)
+
 5. Sao lưu S3 bucket lưu remote state (`sh-tfstate-phuctien-us-east-1-2026`) theo chính sách lưu trữ trước khi dọn dẹp `terraform/bootstrap/`.

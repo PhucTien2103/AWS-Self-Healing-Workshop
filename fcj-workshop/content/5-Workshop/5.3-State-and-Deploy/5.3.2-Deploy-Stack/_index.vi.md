@@ -14,7 +14,15 @@ Tạo tệp kế hoạch thực thi `deployment-lab.tfplan` để kiểm duyệt
 terraform -chdir=terraform plan -out="deployment-lab.tfplan"
 ```
 
-Kiểm tra dòng tổng kết hiển thị `Plan: 27 to add, 0 to change, 0 to destroy.`, không có giá trị bí mật trong phần đầu ra và khóa S3 state được giải phóng bình thường:
+Kiểm tra chi tiết kế hoạch triển khai theo từng cụm dịch vụ — gồm AWS Budget (`$10.00/tháng`), 8 CloudWatch Alarms, 2 hàm Lambda (`demo` với lỗi cấu hình `REQUIRED_BUKET` có chủ đích và `orchestrator`), 2 hàng đợi SQS DLQ mã hóa — và dòng tổng kết `Plan: 27 to add, 0 to change, 0 to destroy.` không lộ giá trị bí mật trong outputs:
+
+![Terraform Plan — Khởi tạo Data Sources và AWS Monthly Budget](/images/5-workshop/H-PLAN-02_plan-budget-init.png)
+
+![Terraform Plan — Cấu hình các CloudWatch Metric Alarms](/images/5-workshop/H-PLAN-03_plan-alarms.png)
+
+![Terraform Plan — Cấu hình Demo Lambda và Orchestrator Lambda](/images/5-workshop/H-PLAN-04_plan-lambdas.png)
+
+![Terraform Plan — Hàng đợi SQS DLQ mã hóa và tổng kết 27 tài nguyên](/images/5-workshop/H-PLAN-05_plan-sqs-summary.png)
 
 ![Bản kế hoạch Terraform Plan: 27 tài nguyên sẽ được tạo](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
@@ -35,7 +43,9 @@ terraform -chdir=terraform apply "deployment-lab.tfplan"
 | Sự kiện & Hàng đợi | 1 EventBridge Rule + Target, 2 hàng đợi SQS có mã hóa (`eventbridge-dlq`, `async-failure-dlq`, bật `prevent_destroy`), SQS queue policy |
 | Điều phối | 1 bảng DynamoDB on-demand (`aws-self-healing-agent-incident-coordination`, SSE, TTL, `prevent_destroy`) |
 
-Xác nhận đầu ra báo `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
+Xác nhận tiến trình khởi tạo lần lượt 27 tài nguyên và kết thúc với dòng `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
+
+![Terraform Apply — Tiến trình khởi tạo 27 tài nguyên Serverless (đã che Account ID)](/images/5-workshop/H-APPLY-02_apply-creating.png)
 
 ![Triển khai thành công 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 

@@ -22,7 +22,7 @@ pre: " <b> 1.7. </b> "
 | 3 | - Study response schema validation and Terraform patch allowlist guardrails<br>- Verify human-approval enforcement and duplicate-PR prevention logic | 17/11/2026 | 17/11/2026 | https://docs.pytest.org/en/stable/ |
 | 4 | - Run full offline unit and contract test suite across all modules<br>- Validate Terraform syntax and formatting across bootstrap and app stacks | 18/11/2026 | 18/11/2026 | https://developer.hashicorp.com/terraform/cli/commands/validate |
 | 5 | - Build deterministic Lambda deployment ZIP packages for Demo and Orchestrator functions<br>- Verify SHA-256 package checksums and deployment runbook readiness | 19/11/2026 | 20/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/python-package.html |
-| 7 | - Attend Event #1: AWS Student Community Day Vietnam 2026 (Bitexco 26F)<br>- Learn enterprise cloud security insights and network with university builder clubs | 21/11/2026 | 21/11/2026 | /4-eventparticipated/4.1-event1/ |
+| 7 | - Attend Event #1: AWS Student Community Day Vietnam 2026 (Bitexco 26F)<br>- Learn enterprise cloud security insights and network with university builder clubs | 21/11/2026 | 21/11/2026 | [Event #1 — AWS Student Community Day 2026](/4-eventparticipated/4.1-event1/) |
 
 ### Week 7 Achievements
 

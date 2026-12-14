@@ -22,7 +22,7 @@ pre: " <b> 1.9. </b> "
 | 3 | - Initialize application Terraform root against S3 backend with native lockfile<br>- Generate and review saved Terraform execution plan (27 resources to add) | 01/12/2026 | 01/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/plan |
 | 4 | - Apply reviewed Terraform plan to provision all 27 serverless resources in us-east-1<br>- Confirm Amazon SNS operations alert email subscription | 02/12/2026 | 02/12/2026 | https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html |
 | 5 | - Verify deployed resources directly in AWS Management Console:<br>&emsp; + Lambda Functions and IAM Roles<br>&emsp; + DynamoDB Table, SQS Queues, and EventBridge Rule<br>&emsp; + 8 CloudWatch Alarms, Log Groups, and AWS Budgets | 03/12/2026 | 04/12/2026 | https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html |
-| 7 | - Attend Event #2: AWS re:Invent 2026 Watch & Build Party (Bitexco 26F)<br>- Participate in the 90-minute Fullstack Mini-Hackathon using Kiro and AI-SDLC | 05/12/2026 | 05/12/2026 | /4-eventparticipated/4.2-event2/ |
+| 7 | - Attend Event #2: AWS re:Invent 2026 Watch & Build Party (Bitexco 26F)<br>- Participate in the 90-minute Fullstack Mini-Hackathon using Kiro and AI-SDLC | 05/12/2026 | 05/12/2026 | [Event #2 — AWS re:Invent Watch & Build Party](/4-eventparticipated/4.2-event2/) |
 
 ### Week 9 Achievements
 

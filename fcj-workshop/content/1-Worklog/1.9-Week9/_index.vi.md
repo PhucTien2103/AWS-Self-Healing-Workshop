@@ -22,7 +22,7 @@ pre: " <b> 1.9. </b> "
 | Thứ 3 | - Khởi tạo cấu hình ứng dụng Terraform kết nối S3 backend với khóa trạng thái gốc<br>- Tạo và rà soát tệp kế hoạch thực thi Terraform (27 tài nguyên) | 01/12/2026 | 01/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/plan |
 | Thứ 4 | - Áp dụng kế hoạch Terraform đã kiểm duyệt để triển khai đủ 27 tài nguyên tại us-east-1<br>- Xác nhận đăng ký nhận email cảnh báo vận hành từ Amazon SNS | 02/12/2026 | 02/12/2026 | https://docs.aws.amazon.com/sns/latest/dg/sns-email-notifications.html |
 | Thứ 5 | - Kiểm tra toàn bộ tài nguyên đã triển khai trên AWS Management Console:<br>&emsp; + Hàm Lambda và IAM Roles<br>&emsp; + Bảng DynamoDB, 2 hàng đợi SQS và EventBridge Rule<br>&emsp; + 8 CloudWatch Alarms, Log Groups và AWS Budgets | 03/12/2026 | 04/12/2026 | https://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html |
-| Thứ 7 | - Tham dự Sự kiện 2: AWS re:Invent 2026 Watch & Build Party (Tầng 26 Bitexco)<br>- Tham gia Mini-Hackathon 90 phút xây dựng ứng dụng với Kiro và AI-SDLC | 05/12/2026 | 05/12/2026 | /vi/4-eventparticipated/4.2-event2/ |
+| Thứ 7 | - Tham dự Sự kiện 2: AWS re:Invent 2026 Watch & Build Party (Tầng 26 Bitexco)<br>- Tham gia Mini-Hackathon 90 phút xây dựng ứng dụng với Kiro và AI-SDLC | 05/12/2026 | 05/12/2026 | [Sự kiện 2 — AWS re:Invent Watch & Build Party](/vi/4-eventparticipated/4.2-event2/) |
 
 ### Kết quả đạt được Tuần 9
 

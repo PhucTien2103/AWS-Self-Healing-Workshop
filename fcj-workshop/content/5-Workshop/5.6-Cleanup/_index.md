@@ -47,10 +47,28 @@ When you finish testing and grading:
 1. Disable the EventBridge rule (`aws-self-healing-agent-demo-alarm-rule`) so no new Lambda runs are triggered.
 2. Check any remaining messages in both SQS queues and close or disposition test Pull Requests on GitHub.
 3. Revoke the temporary fine-grained GitHub PAT and delete `/self-healing-agent/github-token` in SSM Parameter Store.
-4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform destroy`, review the `Plan: 0 to add, 0 to change, 27 to destroy.` summary, and confirm all 27 resources are destroyed cleanly:
+4. Remove `prevent_destroy` in a reviewed change, run `terraform -chdir=terraform destroy`, review the full destruction plan (`Plan: 0 to add, 0 to change, 27 to destroy.`), and confirm all 27 resources are destroyed cleanly:
 
-![Terraform Destroy — Plan and Destruction Progress (Account IDs Redacted)](/images/5-workshop/H-DESTROY-01_destroy-plan-progress.png)
-
-![Terraform Destroy Complete — 27 Resources Destroyed (Account IDs Redacted)](/images/5-workshop/H-DESTROY-02_destroy-complete.png)
+![Terraform Destroy — Part 1/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-01.png)
+![Terraform Destroy — Part 2/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-02.png)
+![Terraform Destroy — Part 3/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-03.png)
+![Terraform Destroy — Part 4/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-04.png)
+![Terraform Destroy — Part 5/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-05.png)
+![Terraform Destroy — Part 6/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-06.png)
+![Terraform Destroy — Part 7/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-07.png)
+![Terraform Destroy — Part 8/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-08.png)
+![Terraform Destroy — Part 9/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-09.png)
+![Terraform Destroy — Part 10/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-10.png)
+![Terraform Destroy — Part 11/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-11.png)
+![Terraform Destroy — Part 12/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-12.png)
+![Terraform Destroy — Part 13/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-13.png)
+![Terraform Destroy — Part 14/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-14.png)
+![Terraform Destroy — Part 15/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-15.png)
+![Terraform Destroy — Part 16/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-16.png)
+![Terraform Destroy — Part 17/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-17.png)
+![Terraform Destroy — Part 18/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-18.png)
+![Terraform Destroy — Part 19/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-19.png)
+![Terraform Destroy — Part 20/21 (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-20.png)
+![Terraform Destroy — Part 21/21: Destroy Complete (Account IDs Redacted)](/images/5-workshop/H-DESTROY-STEP-21.png)
 
 5. Back up or retain the S3 remote state bucket (`sh-tfstate-phuctien-us-east-1-2026`) before removing `terraform/bootstrap/`.

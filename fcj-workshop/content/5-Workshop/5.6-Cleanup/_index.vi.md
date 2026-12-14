@@ -47,10 +47,28 @@ Sau khi hoàn tất trình diễn và đánh giá:
 1. Vô hiệu hóa EventBridge rule (`aws-self-healing-agent-demo-alarm-rule`) để ngăn các lần kích hoạt mới.
 2. Kiểm tra toàn bộ tin nhắn còn tồn đọng trong 2 hàng đợi SQS và đóng các Pull Request thử nghiệm trên GitHub.
 3. Thu hồi (revoke) GitHub PAT tạm thời và xóa tham số `/self-healing-agent/github-token` trong SSM Parameter Store.
-4. Gỡ `prevent_destroy` thông qua bản thay đổi đã kiểm duyệt, chạy `terraform -chdir=terraform destroy`, kiểm tra dòng tổng kết `Plan: 0 to add, 0 to change, 27 to destroy.` và xác nhận toàn bộ 27 tài nguyên đã được xóa sạch:
+4. Gỡ `prevent_destroy` thông qua bản thay đổi đã kiểm duyệt, chạy `terraform -chdir=terraform destroy`, kiểm tra đầy đủ kế hoạch xóa (`Plan: 0 to add, 0 to change, 27 to destroy.`) và xác nhận toàn bộ 27 tài nguyên đã được xóa sạch:
 
-![Terraform Destroy — Kế hoạch và tiến trình dọn dẹp 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-DESTROY-01_destroy-plan-progress.png)
-
-![Terraform Destroy Complete — Đã xóa sạch 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-DESTROY-02_destroy-complete.png)
+![Terraform Destroy — Phần 1/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-01.png)
+![Terraform Destroy — Phần 2/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-02.png)
+![Terraform Destroy — Phần 3/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-03.png)
+![Terraform Destroy — Phần 4/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-04.png)
+![Terraform Destroy — Phần 5/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-05.png)
+![Terraform Destroy — Phần 6/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-06.png)
+![Terraform Destroy — Phần 7/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-07.png)
+![Terraform Destroy — Phần 8/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-08.png)
+![Terraform Destroy — Phần 9/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-09.png)
+![Terraform Destroy — Phần 10/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-10.png)
+![Terraform Destroy — Phần 11/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-11.png)
+![Terraform Destroy — Phần 12/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-12.png)
+![Terraform Destroy — Phần 13/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-13.png)
+![Terraform Destroy — Phần 14/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-14.png)
+![Terraform Destroy — Phần 15/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-15.png)
+![Terraform Destroy — Phần 16/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-16.png)
+![Terraform Destroy — Phần 17/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-17.png)
+![Terraform Destroy — Phần 18/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-18.png)
+![Terraform Destroy — Phần 19/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-19.png)
+![Terraform Destroy — Phần 20/21 (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-20.png)
+![Terraform Destroy — Phần 21/21: Hoàn tất xóa 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-DESTROY-STEP-21.png)
 
 5. Sao lưu S3 bucket lưu remote state (`sh-tfstate-phuctien-us-east-1-2026`) theo chính sách lưu trữ trước khi dọn dẹp `terraform/bootstrap/`.

@@ -14,16 +14,24 @@ Tạo tệp kế hoạch thực thi `deployment-lab.tfplan` để kiểm duyệt
 terraform -chdir=terraform plan -out="deployment-lab.tfplan"
 ```
 
-Kiểm tra chi tiết kế hoạch triển khai theo từng cụm dịch vụ — gồm AWS Budget (`$10.00/tháng`), 8 CloudWatch Alarms, 2 hàm Lambda (`demo` với lỗi cấu hình `REQUIRED_BUKET` có chủ đích và `orchestrator`), 2 hàng đợi SQS DLQ mã hóa — và dòng tổng kết `Plan: 27 to add, 0 to change, 0 to destroy.` không lộ giá trị bí mật trong outputs:
+Kiểm tra toàn bộ kế hoạch triển khai đủ 27 tài nguyên AWS (`Plan: 27 to add, 0 to change, 0 to destroy.`), không có giá trị bí mật trong outputs:
 
-![Terraform Plan — Khởi tạo Data Sources và AWS Monthly Budget](/images/5-workshop/H-PLAN-02_plan-budget-init.png)
-
-![Terraform Plan — Cấu hình các CloudWatch Metric Alarms](/images/5-workshop/H-PLAN-03_plan-alarms.png)
-
-![Terraform Plan — Cấu hình Demo Lambda và Orchestrator Lambda](/images/5-workshop/H-PLAN-04_plan-lambdas.png)
-
-![Terraform Plan — Hàng đợi SQS DLQ mã hóa và tổng kết 27 tài nguyên](/images/5-workshop/H-PLAN-05_plan-sqs-summary.png)
-
+![Terraform Plan — Phần 1/16](/images/5-workshop/H-PLAN-STEP-01.png)
+![Terraform Plan — Phần 2/16](/images/5-workshop/H-PLAN-STEP-02.png)
+![Terraform Plan — Phần 3/16](/images/5-workshop/H-PLAN-STEP-03.png)
+![Terraform Plan — Phần 4/16](/images/5-workshop/H-PLAN-STEP-04.png)
+![Terraform Plan — Phần 5/16](/images/5-workshop/H-PLAN-STEP-05.png)
+![Terraform Plan — Phần 6/16](/images/5-workshop/H-PLAN-STEP-06.png)
+![Terraform Plan — Phần 7/16](/images/5-workshop/H-PLAN-STEP-07.png)
+![Terraform Plan — Phần 8/16](/images/5-workshop/H-PLAN-STEP-08.png)
+![Terraform Plan — Phần 9/16](/images/5-workshop/H-PLAN-STEP-09.png)
+![Terraform Plan — Phần 10/16](/images/5-workshop/H-PLAN-STEP-10.png)
+![Terraform Plan — Phần 11/16](/images/5-workshop/H-PLAN-STEP-11.png)
+![Terraform Plan — Phần 12/16](/images/5-workshop/H-PLAN-STEP-12.png)
+![Terraform Plan — Phần 13/16](/images/5-workshop/H-PLAN-STEP-13.png)
+![Terraform Plan — Phần 14/16](/images/5-workshop/H-PLAN-STEP-14.png)
+![Terraform Plan — Phần 15/16](/images/5-workshop/H-PLAN-STEP-15.png)
+![Terraform Plan — Phần 16/16](/images/5-workshop/H-PLAN-STEP-16.png)
 ![Bản kế hoạch Terraform Plan: 27 tài nguyên sẽ được tạo](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
 ---
@@ -45,8 +53,8 @@ terraform -chdir=terraform apply "deployment-lab.tfplan"
 
 Xác nhận tiến trình khởi tạo lần lượt 27 tài nguyên và kết thúc với dòng `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
 
-![Terraform Apply — Tiến trình khởi tạo 27 tài nguyên Serverless (đã che Account ID)](/images/5-workshop/H-APPLY-02_apply-creating.png)
-
+![Terraform Apply — Phần 1/2: Tiến trình khởi tạo 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-01.png)
+![Terraform Apply — Phần 2/2: Hoàn tất triển khai và Outputs (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-02.png)
 ![Triển khai thành công 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 
 ---

@@ -14,16 +14,24 @@ Create a saved execution plan for review before applying changes to AWS:
 terraform -chdir=terraform plan -out="deployment-lab.tfplan"
 ```
 
-Verify the execution plan across each service layer—including the `$10.00` monthly AWS Budget, 8 CloudWatch Metric Alarms, both Lambda functions (`demo` with its intentional `REQUIRED_BUKET` typo and `orchestrator`), and the encrypted SQS Dead-Letter Queues—ending with `Plan: 27 to add, 0 to change, 0 to destroy.` and no secret values in outputs:
+Verify the full execution plan across all 27 serverless resources (`Plan: 27 to add, 0 to change, 0 to destroy.`), with no secret values in outputs:
 
-![Terraform Plan — Data Sources & Monthly AWS Budget](/images/5-workshop/H-PLAN-02_plan-budget-init.png)
-
-![Terraform Plan — CloudWatch Metric Alarms](/images/5-workshop/H-PLAN-03_plan-alarms.png)
-
-![Terraform Plan — Demo and Orchestrator Lambda Functions](/images/5-workshop/H-PLAN-04_plan-lambdas.png)
-
-![Terraform Plan — Encrypted SQS DLQ & 27-Resource Summary](/images/5-workshop/H-PLAN-05_plan-sqs-summary.png)
-
+![Terraform Plan — Part 1/16](/images/5-workshop/H-PLAN-STEP-01.png)
+![Terraform Plan — Part 2/16](/images/5-workshop/H-PLAN-STEP-02.png)
+![Terraform Plan — Part 3/16](/images/5-workshop/H-PLAN-STEP-03.png)
+![Terraform Plan — Part 4/16](/images/5-workshop/H-PLAN-STEP-04.png)
+![Terraform Plan — Part 5/16](/images/5-workshop/H-PLAN-STEP-05.png)
+![Terraform Plan — Part 6/16](/images/5-workshop/H-PLAN-STEP-06.png)
+![Terraform Plan — Part 7/16](/images/5-workshop/H-PLAN-STEP-07.png)
+![Terraform Plan — Part 8/16](/images/5-workshop/H-PLAN-STEP-08.png)
+![Terraform Plan — Part 9/16](/images/5-workshop/H-PLAN-STEP-09.png)
+![Terraform Plan — Part 10/16](/images/5-workshop/H-PLAN-STEP-10.png)
+![Terraform Plan — Part 11/16](/images/5-workshop/H-PLAN-STEP-11.png)
+![Terraform Plan — Part 12/16](/images/5-workshop/H-PLAN-STEP-12.png)
+![Terraform Plan — Part 13/16](/images/5-workshop/H-PLAN-STEP-13.png)
+![Terraform Plan — Part 14/16](/images/5-workshop/H-PLAN-STEP-14.png)
+![Terraform Plan — Part 15/16](/images/5-workshop/H-PLAN-STEP-15.png)
+![Terraform Plan — Part 16/16](/images/5-workshop/H-PLAN-STEP-16.png)
 ![Saved Terraform Plan Summary (27 to add)](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
 ---
@@ -45,8 +53,8 @@ terraform -chdir=terraform apply "deployment-lab.tfplan"
 
 Confirm the terminal provisions all 27 resources cleanly and prints `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
 
-![Terraform Apply — Provisioning 27 Serverless Resources (Account IDs Redacted)](/images/5-workshop/H-APPLY-02_apply-creating.png)
-
+![Terraform Apply — Part 1/2: Provisioning 27 Serverless Resources (Account IDs Redacted)](/images/5-workshop/H-APPLY-STEP-01.png)
+![Terraform Apply — Part 2/2: Apply Complete & Outputs (Account IDs Redacted)](/images/5-workshop/H-APPLY-STEP-02.png)
 ![Terraform Apply Complete — 27 Resources Added (Account IDs Redacted)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 
 ---

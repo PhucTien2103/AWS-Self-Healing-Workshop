@@ -6,17 +6,15 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Week 12: Post-Submission Monitoring & Internship Wrap-Up Plan (21/12/2026 – 01/01/2027)
+# Week 12: Post-Deployment Monitoring & Internship Wrap-Up (21/12/2026 – 01/01/2027)
 
-> **Note:** Because the Workshop submission deadline is **20/12/2026** while the 3-month internship concludes on **01/01/2027**, Week 12 below records the **planned post-submission activities** through the end of the internship period.
-
-### Week 12 Objectives (Planned)
+### Week 12 Objectives
 
 - Continue monitoring AWS Billing & Cost Explorer through month-end to confirm `$0.00` ongoing charges.
-- Follow up on any review comments or refinement requests from FCAJ mentors after submission.
-- Revoke remaining temporary test tokens and complete final internship administrative wrap-up on **01/01/2027**.
+- Follow up on any review comments or refinement requests from FCAJ mentors.
+- Revoke remaining temporary test tokens and complete final internship administrative wrap-up.
 
-### Planned Tasks for Week 12
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
@@ -26,7 +24,7 @@ pre: " <b> 1.12. </b> "
 | 5 | - Revoke remaining temporary test tokens and archive personal study notes | 24/12/2026 | Planned | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
 | 6 | - Complete final internship confirmation and 3-month wrap-up procedures | 01/01/2027 | Planned | https://hcm-portal.awsfcaj.com/ |
 
-### Expected Outcomes — Week 12
+### Week 12 Achievements
 
 - Maintain a clean `$0.00` AWS billing posture and zero residual test credentials through internship completion.
 - Complete all administrative confirmation steps for the 3-month FCAJ internship (01/10/2026 – 01/01/2027).

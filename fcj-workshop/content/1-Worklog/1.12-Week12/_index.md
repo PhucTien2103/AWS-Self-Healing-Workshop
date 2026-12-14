@@ -21,9 +21,9 @@ pre: " <b> 1.12. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
 | 2 | - Monitor AWS Billing & Cost Explorer after clean-up to confirm $0.00 ongoing charges | 21/12/2026 | Planned | https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html |
-| 3 | - Follow up on evaluation feedback from FCAJ mentors and reviewers | 23/12/2026 | Planned | https://hcm-portal.awsfcaj.com/ |
-| 4 | - Address any documentation clarifications or technical questions if requested during review | 25/12/2026 | Planned | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
-| 5 | - Revoke remaining temporary test tokens and archive personal study notes | 29/12/2026 | Planned | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
+| 3 | - Follow up on evaluation feedback from FCAJ mentors and reviewers | 22/12/2026 | Planned | https://hcm-portal.awsfcaj.com/ |
+| 4 | - Address any documentation clarifications or technical questions if requested during review | 23/12/2026 | Planned | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
+| 5 | - Revoke remaining temporary test tokens and archive personal study notes | 24/12/2026 | Planned | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
 | 6 | - Complete final internship confirmation and 3-month wrap-up procedures | 01/01/2027 | Planned | https://hcm-portal.awsfcaj.com/ |
 
 ### Expected Outcomes — Week 12

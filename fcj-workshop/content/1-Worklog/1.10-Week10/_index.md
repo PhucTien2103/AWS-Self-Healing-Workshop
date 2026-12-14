@@ -19,10 +19,9 @@ pre: " <b> 1.10. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
 | 2 | - Invoke Demo Lambda to trigger the controlled KeyError incident<br>- Verify CloudWatch Alarm state change (OK to ALARM) and EventBridge delivery | 07/12/2026 | 07/12/2026 | https://docs.aws.amazon.com/lambda/latest/dg/invocation-retries.html |
-| 3 | - Inspect AWS Service Quotas for Amazon Bedrock on-demand models in us-east-1<br>- Verify live Bedrock Converse API invocation with Amazon Nova Lite | 09/12/2026 | 09/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html |
-| 4 | - Run full live end-to-end remediation test under Amazon Bedrock mode:<br>&emsp; + Inspect structured JSON audit logs in CloudWatch<br>&emsp; + Verify automated GitHub Pull Request diff (+1/-1) and Review required status | 10/12/2026 | 11/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/model-ids.html |
-| 5 | - Attend Event #3: Cloud Mastery x FCAJ — Enterprise CloudOps (Bitexco 26F)<br>- Study Shift-Left Security, Autonomous CloudOps, Transit Gateway, and ARC Zonal Shift | 12/12/2026 | 12/12/2026 | /4-eventparticipated/4.3-event3/ |
-| 6 | - Record live end-to-end Demo video (Alarm trigger, Bedrock logs, GitHub PR review guardrail)<br>- Publish Demo video on YouTube with chapter timestamps | 12/12/2026 | 12/12/2026 | https://youtu.be/ckeLggEkzhs |
+| 3 | - Inspect AWS Service Quotas for Amazon Bedrock on-demand models in us-east-1<br>- Verify live Bedrock Converse API invocation with Amazon Nova Lite | 08/12/2026 | 09/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html |
+| 5 | - Run full live end-to-end remediation test under Amazon Bedrock mode:<br>&emsp; + Inspect structured JSON audit logs in CloudWatch<br>&emsp; + Verify automated GitHub Pull Request diff (+1/-1) and Review required status | 10/12/2026 | 11/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/model-ids.html |
+| 7 | - Attend Event #3: Cloud Mastery x FCAJ — Enterprise CloudOps (Bitexco 26F)<br>- Record and publish the live end-to-end Demo video on YouTube with chapter timestamps | 12/12/2026 | 12/12/2026 | https://youtu.be/ckeLggEkzhs |
 
 ### Week 10 Achievements
 

@@ -22,7 +22,7 @@ pre: " <b> 1.7. </b> "
 | Thứ 3 | - Tìm hiểu bộ kiểm duyệt JSON schema và rào chắn allowlist bản vá Terraform<br>- Kiểm tra cơ chế bắt buộc con người duyệt và chống tạo Pull Request trùng lặp | 17/11/2026 | 17/11/2026 | https://docs.pytest.org/en/stable/ |
 | Thứ 4 | - Thực thi trọn bộ kiểm thử đơn vị và kiểm thử hợp đồng offline<br>- Kiểm tra tính hợp lệ và định dạng mã Terraform cho cả bootstrap và ứng dụng | 18/11/2026 | 18/11/2026 | https://developer.hashicorp.com/terraform/cli/commands/validate |
 | Thứ 5 | - Đóng gói tệp ZIP triển khai xác định cho Demo Lambda và Orchestrator Lambda<br>- Đối chiếu mã băm SHA-256 và rà soát tài liệu hướng dẫn triển khai | 19/11/2026 | 20/11/2026 | https://docs.aws.amazon.com/lambda/latest/dg/python-package.html |
-| Thứ 6 | - Tham dự Sự kiện 1: AWS Student Community Day Vietnam 2026 (Tầng 26 Bitexco)<br>- Tiếp thu kinh nghiệm bảo mật Cloud doanh nghiệp và giao lưu cộng đồng Builder | 21/11/2026 | 21/11/2026 | /vi/4-eventparticipated/4.1-event1/ |
+| Thứ 7 | - Tham dự Sự kiện 1: AWS Student Community Day Vietnam 2026 (Tầng 26 Bitexco)<br>- Tiếp thu kinh nghiệm bảo mật Cloud doanh nghiệp và giao lưu cộng đồng Builder | 21/11/2026 | 21/11/2026 | /vi/4-eventparticipated/4.1-event1/ |
 
 ### Kết quả đạt được Tuần 7
 

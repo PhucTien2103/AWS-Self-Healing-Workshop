@@ -21,9 +21,9 @@ pre: " <b> 1.12. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
 | Thứ 2 | - Theo dõi AWS Billing & Cost Explorer sau dọn dẹp để đảm bảo không phát sinh chi phí ($0.00) | 21/12/2026 | Dự kiến | https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html |
-| Thứ 3 | - Theo dõi phản hồi, nhận xét đánh giá báo cáo từ Mentor và Ban tổ chức FCAJ | 23/12/2026 | Dự kiến | https://hcm-portal.awsfcaj.com/ |
-| Thứ 4 | - Bổ sung, làm rõ tài liệu hoặc giải đáp kỹ thuật nếu có yêu cầu trong quá trình đánh giá | 25/12/2026 | Dự kiến | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
-| Thứ 5 | - Thu hồi các token thử nghiệm còn lại và lưu trữ bộ tài liệu học tập cá nhân | 29/12/2026 | Dự kiến | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
+| Thứ 3 | - Theo dõi phản hồi, nhận xét đánh giá báo cáo từ Mentor và Ban tổ chức FCAJ | 22/12/2026 | Dự kiến | https://hcm-portal.awsfcaj.com/ |
+| Thứ 4 | - Bổ sung, làm rõ tài liệu hoặc giải đáp kỹ thuật nếu có yêu cầu trong quá trình đánh giá | 23/12/2026 | Dự kiến | https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html |
+| Thứ 5 | - Thu hồi các token thử nghiệm còn lại và lưu trữ bộ tài liệu học tập cá nhân | 24/12/2026 | Dự kiến | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens |
 | Thứ 6 | - Hoàn tất thủ tục xác nhận và tổng kết kỳ thực tập 3 tháng tại FCAJ | 01/01/2027 | Dự kiến | https://hcm-portal.awsfcaj.com/ |
 
 ### Kết quả dự kiến Tuần 12

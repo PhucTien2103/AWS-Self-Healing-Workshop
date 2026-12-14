@@ -19,10 +19,9 @@ pre: " <b> 1.10. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
 | Thứ 2 | - Kích hoạt Demo Lambda tạo sự cố KeyError có kiểm soát<br>- Xác minh CloudWatch Alarm chuyển trạng thái (OK sang ALARM) và EventBridge điều phối | 07/12/2026 | 07/12/2026 | https://docs.aws.amazon.com/lambda/latest/dg/invocation-retries.html |
-| Thứ 3 | - Kiểm tra hạn mức dịch vụ Amazon Bedrock trên AWS Service Quotas tại us-east-1<br>- Kiểm thử gọi trực tiếp API Bedrock Converse với mô hình Amazon Nova Lite | 09/12/2026 | 09/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html |
-| Thứ 4 | - Chạy kiểm chứng toàn bộ chuỗi xử lý sự cố với Amazon Bedrock thực tế:<br>&emsp; + Đối chiếu nhật ký kiểm toán JSON trên CloudWatch Logs<br>&emsp; + Xác minh GitHub Pull Request tự động (diff +1/-1) và trạng thái Review required | 10/12/2026 | 11/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/model-ids.html |
-| Thứ 5 | - Tham dự Sự kiện 3: Cloud Mastery x FCAJ — CloudOps thực chiến (Tầng 26 Bitexco)<br>- Tiếp thu kiến thức về Shift-Left Security, Autonomous CloudOps, Transit Gateway và ARC Zonal Shift | 12/12/2026 | 12/12/2026 | /vi/4-eventparticipated/4.3-event3/ |
-| Thứ 6 | - Quay Video Demo chạy thực tế liền mạch (kích hoạt lỗi, Alarm, log Bedrock, GitHub PR)<br>- Đăng tải Video Demo kèm mốc thời gian từng giai đoạn lên YouTube | 12/12/2026 | 12/12/2026 | https://youtu.be/ckeLggEkzhs |
+| Thứ 3 | - Kiểm tra hạn mức dịch vụ Amazon Bedrock trên AWS Service Quotas tại us-east-1<br>- Kiểm thử gọi trực tiếp API Bedrock Converse với mô hình Amazon Nova Lite | 08/12/2026 | 09/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html |
+| Thứ 5 | - Chạy kiểm chứng toàn bộ chuỗi xử lý sự cố với Amazon Bedrock thực tế:<br>&emsp; + Đối chiếu nhật ký kiểm toán JSON trên CloudWatch Logs<br>&emsp; + Xác minh GitHub Pull Request tự động (diff +1/-1) và trạng thái Review required | 10/12/2026 | 11/12/2026 | https://docs.aws.amazon.com/bedrock/latest/userguide/model-ids.html |
+| Thứ 7 | - Tham dự Sự kiện 3: Cloud Mastery x FCAJ — CloudOps thực chiến (Tầng 26 Bitexco)<br>- Quay và đăng tải Video Demo vận hành thực tế liền mạch lên YouTube | 12/12/2026 | 12/12/2026 | https://youtu.be/ckeLggEkzhs |
 
 ### Kết quả đạt được Tuần 10
 

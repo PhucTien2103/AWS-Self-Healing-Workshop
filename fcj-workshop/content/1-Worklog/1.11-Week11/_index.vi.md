@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Tuần 11: Hoàn thiện Workshop song ngữ, Dọn tài nguyên & Nộp bài trước hạn (14/12/2026 – 19/12/2026)
+# Tuần 11: Hoàn thiện Workshop song ngữ, Dọn tài nguyên & Nộp bài trước hạn (14/12/2026 – 18/12/2026)
 
 ### Mục tiêu Tuần 11
 
@@ -18,11 +18,11 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ 2 | - Hoàn thiện website Workshop song ngữ (`fcj-workshop`) và cấu hình xuất bản GitHub Pages<br>- Bổ sung đầy đủ chuỗi ảnh Terraform `plan`, `apply`, `destroy` kèm diễn giải kỹ thuật và che Account ID 12 số<br>- Thực hiện dọn dẹp tài nguyên (Clean-up) và xác nhận không còn tài nguyên phát sinh phí trên Lambda, DynamoDB, SQS và S3 | 14/12/2026 | 14/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/destroy |
-| Thứ 3 | - Đối chiếu tính đồng nhất giữa Đề xuất, Sơ đồ XML, 3 bài Blog, 3 sự kiện và Bảng chi phí<br>- Kiểm tra toàn bộ liên kết tài liệu tham khảo, Video Demo nhúng và trình bày song ngữ | 14/12/2026 | 14/12/2026 | https://github.com/thienluhoan/fcj-workshop-template |
-| Thứ 4 | - Nộp liên kết website Workshop cá nhân lên FCAJ Portal trước hạn 20/12/2026<br>- Phối hợp với trưởng nhóm rà soát bộ nộp nhóm (`summary.md` và `my_aws_architecture.xml`) | 14/12/2026 | Dự kiến (trước 20/12/2026) | https://hcm-portal.awsfcaj.com/ |
-| Thứ 5 | - Kiểm tra AWS Billing & Cost Explorer sau khi dọn dẹp để xác nhận không phát sinh chi phí ($0.00)<br>- Rà soát các khóa truy cập IAM tạm thời và GitHub token thử nghiệm | 16/12/2026 | Dự kiến (trước 20/12/2026) | https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html |
-| Thứ 6 | - Rà soát hiển thị lần cuối trên GitHub Pages và xác nhận trạng thái nộp bài trên FCAJ Portal | 18/12/2026 | Dự kiến (trước 20/12/2026) | https://docs.github.com/en/pages |
+| Thứ 2 | - Hoàn thiện website Workshop song ngữ (`fcj-workshop`), đối chiếu tính đồng nhất Đề xuất, 3 bài Blog, 3 sự kiện và Bảng chi phí<br>- Bổ sung đầy đủ chuỗi ảnh Terraform `plan`, `apply`, `destroy` kèm diễn giải kỹ thuật và che Account ID 12 số<br>- Thực hiện dọn dẹp tài nguyên (Clean-up) và xác nhận không còn tài nguyên phát sinh phí | 14/12/2026 | 14/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/destroy |
+| Thứ 3 | - Nộp liên kết website Workshop cá nhân lên FCAJ Portal<br>- Phối hợp với trưởng nhóm rà soát bộ nộp nhóm (`summary.md` và `my_aws_architecture.xml`) | 15/12/2026 | Dự kiến | https://hcm-portal.awsfcaj.com/ |
+| Thứ 4 | - Kiểm tra AWS Billing & Cost Explorer sau khi dọn dẹp để xác nhận không phát sinh chi phí ($0.00) | 16/12/2026 | Dự kiến | https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html |
+| Thứ 5 | - Rà soát các khóa truy cập IAM tạm thời và GitHub token thử nghiệm | 17/12/2026 | Dự kiến | https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html |
+| Thứ 6 | - Rà soát hiển thị lần cuối trên GitHub Pages và xác nhận trạng thái nộp bài trước hạn | 18/12/2026 | Dự kiến | https://docs.github.com/en/pages |
 
 ### Kết quả đạt được Tuần 11 (tính đến 14/12/2026)
 

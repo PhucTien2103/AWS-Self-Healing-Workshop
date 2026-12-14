@@ -18,10 +18,10 @@ pre: " <b> 1.1. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 |---|---|---|---|---|
-| 2 | - Get acquainted with FCAJ members and teammates<br>- Read and take note of internship rules and regulations | 01/10/2026 | 01/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | - Learn about AWS global infrastructure and core service groups:<br>&emsp; + Compute (EC2, Lambda)<br>&emsp; + Storage (S3, EBS)<br>&emsp; + Networking (VPC)<br>&emsp; + Database (RDS, DynamoDB) | 02/10/2026 | 02/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 4 | - Create AWS account and secure root user with MFA<br>- Learn about IAM Users, Roles, Policies, and Least Privilege<br>- Practice:<br>&emsp; + Create non-root IAM user<br>&emsp; + Configure AWS Budgets monthly cost alert | 05/10/2026 | 06/10/2026 | https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html |
-| 5 | - Learn about AWS Management Console and AWS CLI v2<br>- Practice:<br>&emsp; + Install and configure AWS CLI v2<br>&emsp; + Verify caller identity via STS | 07/10/2026 | 08/10/2026 | https://docs.aws.amazon.com/cli/latest/userguide/ |
+| 5 | - Get acquainted with FCAJ members and teammates<br>- Read and take note of internship rules and regulations | 01/10/2026 | 01/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | - Learn about AWS global infrastructure and core service groups:<br>&emsp; + Compute (EC2, Lambda)<br>&emsp; + Storage (S3, EBS)<br>&emsp; + Networking (VPC)<br>&emsp; + Database (RDS, DynamoDB) | 02/10/2026 | 02/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 2 | - Create AWS account and secure root user with MFA<br>- Learn about IAM Users, Roles, Policies, and Least Privilege<br>- Practice:<br>&emsp; + Create non-root IAM user<br>&emsp; + Configure AWS Budgets monthly cost alert | 05/10/2026 | 06/10/2026 | https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html |
+| 4 | - Learn about AWS Management Console and AWS CLI v2<br>- Practice:<br>&emsp; + Install and configure AWS CLI v2<br>&emsp; + Verify caller identity via STS | 07/10/2026 | 08/10/2026 | https://docs.aws.amazon.com/cli/latest/userguide/ |
 | 6 | - Review Week 1 labs and prepare Python 3.12 & Git environment<br>- Explore AWS Study Group learning portal and YouTube channel | 09/10/2026 | 09/10/2026 | https://www.youtube.com/@AWSStudyGroup |
 
 ### Week 1 Achievements

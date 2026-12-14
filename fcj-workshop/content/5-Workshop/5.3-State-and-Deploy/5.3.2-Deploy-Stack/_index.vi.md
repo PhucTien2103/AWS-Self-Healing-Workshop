@@ -56,7 +56,6 @@ Kiểm duyệt toàn bộ kế hoạch triển khai đủ 27 tài nguyên Server
 ![Terraform Plan 14/16 — SNS Email Subscription và Async Failure SQS DLQ](/images/5-workshop/H-PLAN-STEP-14.png)
 ![Terraform Plan 15/16 — EventBridge SQS DLQ và Queue Policy](/images/5-workshop/H-PLAN-STEP-15.png)
 ![Terraform Plan 16/16 — Tổng kết 27 tài nguyên và Outputs](/images/5-workshop/H-PLAN-STEP-16.png)
-![Bản kế hoạch Terraform Plan: 27 tài nguyên sẽ được tạo](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
 ---
 
@@ -79,7 +78,6 @@ Xác nhận Terraform khởi tạo song song đủ 27 tài nguyên Serverless (L
 
 ![Terraform Apply 1/2 — Tiến trình khởi tạo 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-01.png)
 ![Terraform Apply 2/2 — Hoàn tất triển khai và Outputs (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-02.png)
-![Triển khai thành công 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 
 ---
 

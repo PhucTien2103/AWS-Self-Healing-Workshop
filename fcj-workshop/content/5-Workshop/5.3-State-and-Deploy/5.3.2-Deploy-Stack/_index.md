@@ -56,7 +56,6 @@ Verify the full execution plan across all 27 serverless resources grouped into f
 ![Terraform Plan 14/16 — SNS Email Subscription & Async Failure SQS DLQ](/images/5-workshop/H-PLAN-STEP-14.png)
 ![Terraform Plan 15/16 — EventBridge SQS DLQ & Queue Policy](/images/5-workshop/H-PLAN-STEP-15.png)
 ![Terraform Plan 16/16 — 27-Resource Plan Summary & Outputs](/images/5-workshop/H-PLAN-STEP-16.png)
-![Saved Terraform Plan Summary (27 to add)](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
 ---
 
@@ -79,7 +78,6 @@ Confirm Terraform provisions all 27 serverless resources in parallel (Log Groups
 
 ![Terraform Apply 1/2 — Provisioning 27 Serverless Resources (Account IDs Redacted)](/images/5-workshop/H-APPLY-STEP-01.png)
 ![Terraform Apply 2/2 — Apply Complete & Stack Outputs (Account IDs Redacted)](/images/5-workshop/H-APPLY-STEP-02.png)
-![Terraform Apply Complete — 27 Resources Added (Account IDs Redacted)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 
 ---
 

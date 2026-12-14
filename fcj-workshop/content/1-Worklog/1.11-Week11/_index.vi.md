@@ -6,28 +6,29 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Tuần 11: Tài liệu Workshop song ngữ, Phân tích chi phí & Dọn dẹp tài nguyên (14/12/2026 – 18/12/2026)
+# Tuần 11: Hoàn thiện Workshop song ngữ, Dọn tài nguyên & Nộp bài trước hạn (14/12/2026 – 19/12/2026)
 
 ### Mục tiêu Tuần 11
 
-- Xây dựng và xuất bản trang tài liệu Workshop song ngữ (EN/VI) bằng Hugo và GitHub Actions.
-- Hoàn thiện đối chiếu 5 trụ cột AWS Well-Architected, bảng dự toán chi phí và bộ ảnh minh chứng đã che thông tin tài khoản.
-- Thực hiện dọn dẹp tài nguyên thực hành an toàn bằng Terraform và kiểm tra không còn tài nguyên phát sinh phí.
+- Hoàn thiện và xuất bản trang tài liệu Workshop song ngữ (EN/VI) bằng Hugo và GitHub Actions trước hạn nộp **20/12/2026**.
+- Hoàn tất đối chiếu 5 trụ cột AWS Well-Architected, bảng dự toán chi phí và bộ ảnh minh chứng AWS Console/Terraform đã che Account ID.
+- Thực hiện dọn dẹp tài nguyên an toàn bằng Terraform (`27 destroyed`), xác nhận không còn tài nguyên phát sinh phí và nộp liên kết Workshop trên FCAJ Portal.
 
 ### Các công việc cần triển khai trong tuần này
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |---|---|---|---|---|
-| Thứ 2 | - Dựng trang tài liệu Workshop song ngữ bằng Hugo theo mẫu chuẩn FCAJ<br>- Cấu hình quy trình xuất bản tự động qua GitHub Actions lên GitHub Pages | 14/12/2026 | 14/12/2026 | https://gohugo.io/documentation/ |
-| Thứ 3 | - Biên tập hướng dẫn triển khai Terraform và quy trình kiểm thử từng bước<br>- Kiểm tra che thông tin Account ID trên toàn bộ ảnh AWS Console và nhúng Video Demo | 15/12/2026 | 15/12/2026 | https://github.com/thienluhoan/fcj-workshop-template |
-| Thứ 4 | - Rà soát đối chiếu kiến trúc dự án theo đầy đủ 5 trụ cột AWS Well-Architected<br>- Hoàn thiện bảng ước tính chi phí chi tiết từng dịch vụ theo AWS Pricing Calculator | 16/12/2026 | 16/12/2026 | https://calculator.aws/ |
-| Thứ 5 | - Hoàn thiện tài liệu xử lý sự cố (2 hàng đợi SQS DLQ, khóa DynamoDB, kiểm duyệt bản vá)<br>- Rà soát tài liệu tóm tắt kỹ thuật và tệp sơ đồ kiến trúc chuẩn XML | 17/12/2026 | 17/12/2026 | https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html |
-| Thứ 6 | - Thực hiện quy trình dọn dẹp tài nguyên (Clean-up) bằng Terraform theo hướng dẫn<br>- Kiểm tra xác nhận không còn tài nguyên phát sinh chi phí trên Lambda, DynamoDB, SQS và S3 | 18/12/2026 | 18/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/destroy |
+| Thứ 2 | - Hoàn thiện website Workshop song ngữ (`fcj-workshop`) và cấu hình xuất bản GitHub Pages<br>- Bổ sung đầy đủ chuỗi ảnh Terraform `plan`, `apply`, `destroy` kèm diễn giải kỹ thuật và che Account ID 12 số<br>- Thực hiện dọn dẹp tài nguyên (Clean-up) và xác nhận không còn tài nguyên phát sinh phí trên Lambda, DynamoDB, SQS và S3 | 14/12/2026 | 14/12/2026 | https://developer.hashicorp.com/terraform/cli/commands/destroy |
+| Thứ 3 | - Đối chiếu tính đồng nhất giữa Đề xuất, Sơ đồ XML, 3 bài Blog, 3 sự kiện và Bảng chi phí<br>- Kiểm tra toàn bộ liên kết tài liệu tham khảo, Video Demo nhúng và trình bày song ngữ | 14/12/2026 | 14/12/2026 | https://github.com/thienluhoan/fcj-workshop-template |
+| Thứ 4 | - Nộp liên kết website Workshop cá nhân lên FCAJ Portal trước hạn 20/12/2026<br>- Phối hợp với trưởng nhóm rà soát bộ nộp nhóm (`summary.md` và `my_aws_architecture.xml`) | 14/12/2026 | Dự kiến (trước 20/12/2026) | https://hcm-portal.awsfcaj.com/ |
+| Thứ 5 | - Kiểm tra AWS Billing & Cost Explorer sau khi dọn dẹp để xác nhận không phát sinh chi phí ($0.00)<br>- Rà soát các khóa truy cập IAM tạm thời và GitHub token thử nghiệm | 16/12/2026 | Dự kiến (trước 20/12/2026) | https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html |
+| Thứ 6 | - Rà soát hiển thị lần cuối trên GitHub Pages và xác nhận trạng thái nộp bài trên FCAJ Portal | 18/12/2026 | Dự kiến (trước 20/12/2026) | https://docs.github.com/en/pages |
 
-### Kết quả đạt được Tuần 11
+### Kết quả đạt được Tuần 11 (tính đến 14/12/2026)
 
-- Xuất bản hoàn chỉnh website Workshop song ngữ với đầy đủ hình ảnh, dự toán chi phí và Video Demo.
-- Hoàn tất dọn dẹp hạ tầng thực hành an toàn, không phát sinh chi phí ngoài dự kiến.
+- Xuất bản hoàn chỉnh website Workshop song ngữ với đầy đủ hình ảnh đã che Account ID, dự toán chi phí và Video Demo.
+- Hoàn tất dọn dẹp hạ tầng thực hành an toàn (`27/27 tài nguyên đã xóa`), chi phí thực tế ghi nhận `$0.00`.
+- Sẵn sàng nộp báo cáo hoàn chỉnh trước hạn **20/12/2026**.
 
 ### Tài liệu tham khảo
 

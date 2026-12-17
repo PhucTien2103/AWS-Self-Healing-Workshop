@@ -28,6 +28,8 @@ pre: " <b> 4.1. </b> "
 
 ![Ảnh check-in và chụp lưu niệm tại AWS Student Community Day Vietnam 2026 (Tầng 26 Bitexco)](/images/4-events/event1-student-community-day-2026.jpg)
 
+![Ảnh hội trường và màn hình chính sự kiện AWS Student Community Day Vietnam 2026 — 21/11/2026 (Tầng 26 Bitexco)](/images/4-events/event1-student-community-day-stage.jpg?width=480px)
+
 ---
 
 ### Bài học rút ra và đóng góp cá nhân

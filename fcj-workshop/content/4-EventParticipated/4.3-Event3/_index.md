@@ -32,7 +32,9 @@ pre: " <b> 4.3. </b> "
 
 ### Event Photos
 
-![Check-in and group photo at Cloud Mastery x FCAJ — CloudOps Workshop (Bitexco 26F)](/images/4-events/event3-cloud-mastery-cloudops-2026.jpg)
+![Personal check-in photo with Bitexco Visitor Pass at Cloud Mastery x FCAJ — CloudOps (Bitexco 26F)](/images/4-events/event3-cloud-mastery-checkin.jpg?width=420px)
+
+![Group photo at Cloud Mastery x FCAJ — CloudOps Workshop (Bitexco 26F)](/images/4-events/event3-cloud-mastery-cloudops-2026.jpg)
 
 ---
 

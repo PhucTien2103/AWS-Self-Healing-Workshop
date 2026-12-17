@@ -32,7 +32,9 @@ pre: " <b> 4.3. </b> "
 
 ### Hình ảnh tham dự sự kiện
 
-![Ảnh check-in và chụp lưu niệm tại Cloud Mastery x FCAJ — CloudOps thực chiến (Tầng 26 Bitexco)](/images/4-events/event3-cloud-mastery-cloudops-2026.jpg)
+![Ảnh check-in cá nhân với thẻ khách Bitexco tại Cloud Mastery x FCAJ — CloudOps thực chiến (Tầng 26 Bitexco)](/images/4-events/event3-cloud-mastery-checkin.jpg?width=420px)
+
+![Ảnh chụp lưu niệm tại Cloud Mastery x FCAJ — CloudOps thực chiến (Tầng 26 Bitexco)](/images/4-events/event3-cloud-mastery-cloudops-2026.jpg)
 
 ---
 

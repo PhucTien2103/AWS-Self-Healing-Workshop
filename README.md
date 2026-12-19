@@ -1,8 +1,12 @@
-# PR-Based AWS Self-Healing Agent for Lambda Incident Remediation (MVP)
+# PR-Based AWS Self-Healing Agent for Lambda Incident Remediation
 
-Agent tự động phát hiện sự cố AWS Lambda, thu thập bằng chứng từ Amazon CloudWatch và repository GitHub, gọi Amazon Bedrock để phân tích nguyên nhân gốc và đề xuất bản vá qua **Pull Request trên GitHub** theo mô hình **Human-in-the-loop** (không tự động merge hoặc deploy lên production).
+- **Live Bilingual Workshop & Internship Report:** https://phuctien2103.github.io/AWS-Self-Healing-Workshop/
+- **Live End-to-End Demo Video (YouTube):** https://youtu.be/ckeLggEkzhs
+- **Live Amazon Bedrock Verification PR:** https://github.com/PhucTien2103/AWS-Self-Healing/pull/2
 
-> **Lưu ý về phạm vi xác minh hiện tại:** Toàn bộ mã nguồn Python, hạ tầng Terraform, bộ fixture tổng hợp và unit test cục bộ được thiết kế để kiểm thử offline (`MODEL_MODE=mock`, zero live AWS/GitHub API calls). Việc tích hợp trực tiếp với **AWS, Amazon Bedrock và GitHub thật** chưa được chạy xác minh tại môi trường cục bộ do chưa cấu hình thông tin xác thực AWS/GitHub; người dùng cần thực hiện các bước triển khai và kiểm thử thủ công theo hướng dẫn trong thư mục `workshop/`.
+Agent tự động phát hiện sự cố AWS Lambda, thu thập bằng chứng từ Amazon CloudWatch và repository GitHub, gọi **Amazon Bedrock (`amazon.nova-lite-v1:0`)** để phân tích nguyên nhân gốc và đề xuất bản vá qua **Pull Request trên GitHub** theo mô hình **Human-in-the-loop** (không tự động merge hoặc deploy lên production).
+
+> **Trạng thái xác minh:** Toàn bộ 6 tài nguyên S3 remote state và 27 tài nguyên Serverless tại `us-east-1` đã được triển khai thực tế bằng Terraform, kiểm chứng đầu-cuối 100% với **Amazon Bedrock (`MODEL_MODE=bedrock`)** tự mở GitHub Pull Request (`Review required`, không auto-merge), kèm 225/225 unit & contract test đạt 100% và đã hoàn tất Clean-up sạch về 0 tài nguyên (`$0.00`).
 
 ---
 
